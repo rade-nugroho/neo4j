@@ -1,0 +1,8 @@
+{
+  "name": "neo4j-memory",
+  "version": "1.0.0",
+  "description": "Long-term Web3 security memory in Neo4j: audit question bank, Immunefi reports and standards, Ackee findings, and your own audit notes.",
+  "author": { "name": "daemon" },
+  "repository": "https://github.com/rade-nugroho/neo4j",
+  "keywords": ["neo4j", "memory", "knowledge-graph", "smart-contract-audit", "web3-security"]
+}

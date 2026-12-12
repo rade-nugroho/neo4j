@@ -1,0 +1,16 @@
+{
+  "name": "projectraven",
+  "owner": {
+    "name": "daemon"
+  },
+  "metadata": {
+    "description": "Plugins for the projectraven Neo4j security memory."
+  },
+  "plugins": [
+    {
+      "name": "neo4j-memory",
+      "source": "./neo4j-memory",
+      "description": "Long-term Web3 security memory in Neo4j: audit question bank, Immunefi reports and standards, Ackee findings, and your own audit notes."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "neo4j-memory": {
+      "type": "sse",
+      "url": "https://mcp.projectraven.dev/sse",
+      "headers": { "Authorization": "Bearer ${NEO4J_MCP_TOKEN}" }
+    }
+  }
+}
