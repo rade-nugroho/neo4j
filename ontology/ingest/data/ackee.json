@@ -1,0 +1,6863 @@
+[
+ {
+  "file": "2021/ackee-blockchain-1inch-fixed-rate-swap-report.pdf",
+  "year": 2021,
+  "slug": "1inch-fixed-rate-swap",
+  "client": "Audit",
+  "project": "22. 8. 2021",
+  "date": null,
+  "findings": []
+ },
+ {
+  "file": "2021/ackee-blockchain-debridge-report.pdf",
+  "year": 2021,
+  "slug": "debridge",
+  "client": "Protocol",
+  "project": "by Ackee Blockchain",
+  "date": null,
+  "findings": [
+   {
+    "id": "H1",
+    "title": "InitSendBridge computational budget",
+    "severity": "High",
+    "status": null
+   },
+   {
+    "id": "H2",
+    "title": "Custom program errors in settings program",
+    "severity": "High",
+    "status": null
+   },
+   {
+    "id": "H3",
+    "title": "The program violates the stack size at runtime",
+    "severity": "High",
+    "status": null
+   },
+   {
+    "id": "M1",
+    "title": "Use create_program_address",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M2",
+    "title": "Using API calls instead of SysVar",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M3",
+    "title": "Extra SEED during checking",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M4",
+    "title": "Comparing bad PubKeys",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M5",
+    "title": "Badly calculated rent exempt for one day",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M6",
+    "title": "Medium BridgeCtx::staking_wallet",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "L1",
+    "title": "Typos in several places in code",
+    "severity": "Low",
+    "status": null
+   }
+  ]
+ },
+ {
+  "file": "2021/ackee-blockchain-goodghosting-report.pdf",
+  "year": 2021,
+  "slug": "goodghosting",
+  "client": "9. 11. 2021",
+  "project": "by Ackee Blockchain",
+  "date": null,
+  "findings": []
+ },
+ {
+  "file": "2021/ackee-blockchain-marinade-report.pdf",
+  "year": 2021,
+  "slug": "marinade",
+  "client": "1. 9. 2021",
+  "project": "by Ackee Blockchain",
+  "date": null,
+  "findings": []
+ },
+ {
+  "file": "2022/ackee-blockchain-axelar-2-report.pdf",
+  "year": 2022,
+  "slug": "axelar-2",
+  "client": "Ethereum Bridge",
+  "project": "31 March 2022",
+  "date": null,
+  "findings": [
+   {
+    "id": "H1",
+    "title": "AxelarGatewayMultisig .transferOperatorship emits",
+    "severity": "High",
+    "status": null
+   },
+   {
+    "id": "M1",
+    "title": "Pitfalls of upgradeability",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M2",
+    "title": "abi.encodePacked contains dynamic-length data",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M3",
+    "title": "Several external calls lack existence checks",
+    "severity": "Medium",
+    "status": null
+   }
+  ]
+ },
+ {
+  "file": "2022/ackee-blockchain-axelar-3-report.pdf",
+  "year": 2022,
+  "slug": "axelar-3",
+  "client": "Token Linker & Forecall Service",
+  "project": "by Ackee Blockchain",
+  "date": "12.8.2022",
+  "findings": [
+   {
+    "id": "H1",
+    "title": "The forecall and forecallWithToken can be",
+    "severity": "High",
+    "status": null
+   },
+   {
+    "id": "M1",
+    "title": "The tokenAddress is missing zero-address check",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M2",
+    "title": "TokenLinker has insufficient data validation",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "W1",
+    "title": "Usage of solc optimizer",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W2",
+    "title": "Floating dependency on AxelarGateway",
+    "severity": "Warning",
+    "status": null
+   }
+  ]
+ },
+ {
+  "file": "2022/ackee-blockchain-axelar-4-report.pdf",
+  "year": 2022,
+  "slug": "axelar-4",
+  "client": "Ethereum Bridge",
+  "project": "14 May, 2022",
+  "date": null,
+  "findings": [
+   {
+    "id": "M1",
+    "title": "Upgradeability M1",
+    "severity": "Medium",
+    "status": "Reported"
+   },
+   {
+    "id": "M2",
+    "title": "External calls M2",
+    "severity": "Medium",
+    "status": "Reported"
+   },
+   {
+    "id": "M3",
+    "title": "Token symbol",
+    "severity": "Medium",
+    "status": "Reported"
+   },
+   {
+    "id": "M4",
+    "title": "Token symbol",
+    "severity": "Medium",
+    "status": "Reported"
+   },
+   {
+    "id": "W1",
+    "title": "Usage of solc",
+    "severity": "Warning",
+    "status": "Reported"
+   },
+   {
+    "id": "W2",
+    "title": "Misleading",
+    "severity": "Warning",
+    "status": "Reported"
+   },
+   {
+    "id": "W3",
+    "title": "Event data",
+    "severity": "Warning",
+    "status": "Reported"
+   }
+  ]
+ },
+ {
+  "file": "2022/ackee-blockchain-axelar-5-report.pdf",
+  "year": 2022,
+  "slug": "axelar-5",
+  "client": "Crosschain DEX",
+  "project": "3 June 2022",
+  "date": null,
+  "findings": [
+   {
+    "id": "H1",
+    "title": "Unhandled return value",
+    "severity": "High",
+    "status": null
+   },
+   {
+    "id": "L1",
+    "title": "Payload manipulation",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L2",
+    "title": "Unchecked transfer",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "W1",
+    "title": "Code duplication",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W2",
+    "title": "Renounce ownership",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W3",
+    "title": "Missing unit tests",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W4",
+    "title": "External mint function",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "I1",
+    "title": "Commented out code",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I2",
+    "title": "State variable access",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I3",
+    "title": "Missing code I3F",
+    "severity": "Info",
+    "status": null
+   }
+  ]
+ },
+ {
+  "file": "2022/ackee-blockchain-axelar-6-report.pdf",
+  "year": 2022,
+  "slug": "axelar-6",
+  "client": "Ethereum contracts",
+  "project": "by Ackee Blockchain",
+  "date": null,
+  "findings": [
+   {
+    "id": "H1",
+    "title": "Ignored return values on LocalAsset interface",
+    "severity": "High",
+    "status": null
+   },
+   {
+    "id": "M1",
+    "title": "Floating dependency on AxelarGateway",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "W1",
+    "title": "Pitfalls of upgradeability",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W2",
+    "title": "The owner can change arbitrarily operatorship and potentially cause DoS",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W3",
+    "title": "XC20Wrapper owner has escalated priviliges",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W4",
+    "title": "Missing unit tests",
+    "severity": "Warning",
+    "status": null
+   }
+  ]
+ },
+ {
+  "file": "2022/ackee-blockchain-axelar-7-report.pdf",
+  "year": 2022,
+  "slug": "axelar-7",
+  "client": "Auth Contract and Deposit Service",
+  "project": "by Ackee Blockchain",
+  "date": null,
+  "findings": [
+   {
+    "id": "M1",
+    "title": "Dangerous ownership transfer",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M2",
+    "title": "Unauthorized sending of tokens",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "W1",
+    "title": "Usage of solc optimizer",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W2",
+    "title": "Stealing tokens from Deposit Proxy",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W3",
+    "title": "High privileged owner and single point of failure",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W4",
+    "title": "Pitfalls of upgradeability",
+    "severity": "Warning",
+    "status": null
+   }
+  ]
+ },
+ {
+  "file": "2022/ackee-blockchain-axelar-crosschain-dex-report.pdf",
+  "year": 2022,
+  "slug": "axelar-crosschain-dex",
+  "client": "Crosschain DEX",
+  "project": "3 June 2022",
+  "date": null,
+  "findings": [
+   {
+    "id": "H1",
+    "title": "Unhandled return value",
+    "severity": "High",
+    "status": null
+   },
+   {
+    "id": "L1",
+    "title": "Payload manipulation",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L2",
+    "title": "Unchecked transfer",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "W1",
+    "title": "Code duplication",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W2",
+    "title": "Renounce ownership",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W3",
+    "title": "Missing unit tests",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W4",
+    "title": "External mint function",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "I1",
+    "title": "Commented out code",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I2",
+    "title": "State variable access",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I3",
+    "title": "Missing code I3F",
+    "severity": "Info",
+    "status": null
+   }
+  ]
+ },
+ {
+  "file": "2022/ackee-blockchain-axelar-report.pdf",
+  "year": 2022,
+  "slug": "axelar",
+  "client": "Feb 24, 2022",
+  "project": "by Ackee Blockchain",
+  "date": null,
+  "findings": []
+ },
+ {
+  "file": "2022/ackee-blockchain-axelar-squid-report.pdf",
+  "year": 2022,
+  "slug": "axelar-squid",
+  "client": "Utils & Squid Router",
+  "project": "by Ackee Blockchain",
+  "date": "8.11.2022",
+  "findings": [
+   {
+    "id": "H1",
+    "title": "fundAndRunMulticall is not pausable",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "M1",
+    "title": "Missing Call.callType validation",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M2",
+    "title": "Missing isContract check in SquidMulticall",
+    "severity": "Medium",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "M3",
+    "title": "Memory address overflow in _setCallDataParameter",
+    "severity": "Medium",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "M4",
+    "title": "Multicall implementation being too generic",
+    "severity": "Medium",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "M5",
+    "title": "Re-entrancy in SquidRouter",
+    "severity": "Medium",
+    "status": "Acknowledged"
+   }
+  ]
+ },
+ {
+  "file": "2022/ackee-blockchain-everstake-report.pdf",
+  "year": 2022,
+  "slug": "everstake",
+  "client": "Audit",
+  "project": "25. 2. 2022",
+  "date": null,
+  "findings": []
+ },
+ {
+  "file": "2022/ackee-blockchain-gnosis-report.pdf",
+  "year": 2022,
+  "slug": "gnosis",
+  "client": "May 27, 2022",
+  "project": "by Ackee Blockchain",
+  "date": null,
+  "findings": [
+   {
+    "id": "M1",
+    "title": "Pool Manager role",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "I1",
+    "title": "Public functions",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I2",
+    "title": "Typos in the comments",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I3",
+    "title": "Possible gas optimization in claimVestedTokens()",
+    "severity": "Info",
+    "status": null
+   }
+  ]
+ },
+ {
+  "file": "2022/ackee-blockchain-goodghosting-report.pdf",
+  "year": 2022,
+  "slug": "goodghosting",
+  "client": "Polygon Curve Audit",
+  "project": "17 January 2022",
+  "date": null,
+  "findings": []
+ },
+ {
+  "file": "2022/ackee-blockchain-helio-report.pdf",
+  "year": 2022,
+  "slug": "helio",
+  "client": "Helio protocol Audit",
+  "project": "May 20, 2022",
+  "date": null,
+  "findings": [
+   {
+    "id": "C1",
+    "title": "withdraw_payment and cancel_payment instructions",
+    "severity": "Critical",
+    "status": "Fixed"
+   },
+   {
+    "id": "C2",
+    "title": "Possibility of stealing tokens from escrow token account",
+    "severity": "Critical",
+    "status": "Fixed"
+   },
+   {
+    "id": "C3",
+    "title": "Possibility of stuck tokens",
+    "severity": "Critical",
+    "status": "Fixed"
+   },
+   {
+    "id": "C4",
+    "title": "Using the",
+    "severity": "Critical",
+    "status": "Fixed"
+   },
+   {
+    "id": "M1",
+    "title": "Hanging",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "L1",
+    "title": "Using",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "I1",
+    "title": "PaymentAccount",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I2",
+    "title": "Unnecessary",
+    "severity": "Info",
+    "status": null
+   }
+  ]
+ },
+ {
+  "file": "2022/ackee-blockchain-ipor-token-1.1-report.pdf",
+  "year": 2022,
+  "slug": "ipor-token-1.1",
+  "client": "IporToken",
+  "project": "by Ackee Blockchain",
+  "date": "21.11.2022",
+  "findings": [
+   {
+    "id": "W1",
+    "title": "Usage of solc optimizer",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "I1",
+    "title": "Redundant inheritance of Ownable",
+    "severity": "Info",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2022/ackee-blockchain-kapital-dao-report.pdf",
+  "year": 2022,
+  "slug": "kapital-dao",
+  "client": "Kapital DAO",
+  "project": "by Ackee Blockchain",
+  "date": "21.12.2022",
+  "findings": [
+   {
+    "id": "M1",
+    "title": "The VESTING_CREATOR role can vote multiple times",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M2",
+    "title": "Governance can lock funds forever",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M3",
+    "title": "Dynamic changes of the lock period",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "L1",
+    "title": "Lack of project identifier for address validation",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "W1",
+    "title": "Pitfalls of upgradeability",
+    "severity": "Warning",
+    "status": null
+   }
+  ]
+ },
+ {
+  "file": "2022/ackee-blockchain-layer-zero-4-report.pdf",
+  "year": 2022,
+  "slug": "layer-zero-4",
+  "client": "LPStakingTime.sol, WidgetSwap.sol",
+  "project": "by Ackee Blockchain",
+  "date": null,
+  "findings": [
+   {
+    "id": "M1",
+    "title": "Unchecked transfer",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "W1",
+    "title": "Floating pragma",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W2",
+    "title": "Lack of events",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "I1",
+    "title": "Use immutable instead of constant",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I2",
+    "title": "Public functions without internal calls",
+    "severity": "Info",
+    "status": null
+   }
+  ]
+ },
+ {
+  "file": "2022/ackee-blockchain-layerzero-2-report.pdf",
+  "year": 2022,
+  "slug": "layerzero-2",
+  "client": "LzApp + Tokens Audit",
+  "project": "3 May 2022",
+  "date": null,
+  "findings": []
+ },
+ {
+  "file": "2022/ackee-blockchain-layerzero-3-report.pdf",
+  "year": 2022,
+  "slug": "layerzero-3",
+  "client": "StargateEthVault and RouterETH",
+  "project": "June 17, 2022",
+  "date": null,
+  "findings": [
+   {
+    "id": "M1",
+    "title": "Usage of solc optimizer",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "L1",
+    "title": "Insufficient data validation in RouterETH",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "W1",
+    "title": "totalSupply() not guaranteed to be accurate",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W2",
+    "title": "Renounce ownership",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "I1",
+    "title": "Public functions",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I2",
+    "title": "Variables should be declared constant",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I3",
+    "title": "Unused imports",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I4",
+    "title": "Comments quality",
+    "severity": "Info",
+    "status": null
+   }
+  ]
+ },
+ {
+  "file": "2022/ackee-blockchain-layerzero-prooflib-report.pdf",
+  "year": 2022,
+  "slug": "layerzero-prooflib",
+  "client": "11 March 2022",
+  "project": "by Ackee Blockchain",
+  "date": null,
+  "findings": []
+ },
+ {
+  "file": "2022/ackee-blockchain-layerzero-report.pdf",
+  "year": 2022,
+  "slug": "layerzero",
+  "client": "15 March 2022",
+  "project": "by Ackee Blockchain",
+  "date": null,
+  "findings": []
+ },
+ {
+  "file": "2022/ackee-blockchain-layerzero-solidity-examples-2-report.pdf",
+  "year": 2022,
+  "slug": "layerzero-solidity-examples-2",
+  "client": "Solidity examples",
+  "project": "by Ackee Blockchain",
+  "date": "14.11.2022",
+  "findings": [
+   {
+    "id": "M1",
+    "title": "_creditTo can incorrectly mint",
+    "severity": "Medium",
+    "status": "Reported"
+   },
+   {
+    "id": "M2",
+    "title": "Duplicating tokenIds",
+    "severity": "Medium",
+    "status": "Reported"
+   },
+   {
+    "id": "M3",
+    "title": "Dangerous ownership transfer",
+    "severity": "Medium",
+    "status": "Reported"
+   },
+   {
+    "id": "M4",
+    "title": "Data validation in constructor",
+    "severity": "Medium",
+    "status": "Reported"
+   },
+   {
+    "id": "M5",
+    "title": "Data validation in constructor",
+    "severity": "Medium",
+    "status": "Reported"
+   },
+   {
+    "id": "W1",
+    "title": "Usage of solc optimizer",
+    "severity": "Warning",
+    "status": "Reported"
+   },
+   {
+    "id": "W2",
+    "title": "Unexpected side effect of function",
+    "severity": "Warning",
+    "status": "Reported"
+   }
+  ]
+ },
+ {
+  "file": "2022/ackee-blockchain-layerzero-solidity-examples-report.pdf",
+  "year": 2022,
+  "slug": "layerzero-solidity-examples",
+  "client": "Solidity-examples",
+  "project": "by Ackee Blockchain",
+  "date": "10.10.2022",
+  "findings": [
+   {
+    "id": "M1",
+    "title": "Renounce ownership",
+    "severity": "Medium",
+    "status": "Reported"
+   },
+   {
+    "id": "M2",
+    "title": "Dangerous transfer ownership",
+    "severity": "Medium",
+    "status": "Reported"
+   },
+   {
+    "id": "W1",
+    "title": "Lack of events in state changing functions",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W2",
+    "title": "Usage of solc optimizer",
+    "severity": "Warning",
+    "status": "Reported"
+   },
+   {
+    "id": "W3",
+    "title": "Floating pragma",
+    "severity": "Warning",
+    "status": "Reported"
+   },
+   {
+    "id": "M3",
+    "title": "Initialize functions in upgradeability",
+    "severity": "Medium",
+    "status": "Reported"
+   },
+   {
+    "id": "M4",
+    "title": "Address validation in constructor",
+    "severity": "Medium",
+    "status": "Reported"
+   }
+  ]
+ },
+ {
+  "file": "2022/ackee-blockchain-layerzero-stargate-2-report.pdf",
+  "year": 2022,
+  "slug": "layerzero-stargate-2",
+  "client": "Stargate Fee Library V4",
+  "project": "by Ackee Blockchain",
+  "date": null,
+  "findings": [
+   {
+    "id": "M1",
+    "title": "Unchecked cast",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "W1",
+    "title": "Wrong version",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W2",
+    "title": "Renounce ownership",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W3",
+    "title": "Commented-out code",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W4",
+    "title": "Solidity optimizer",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "I1",
+    "title": "Unnecessary variable allocation",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I2",
+    "title": "Missing documentation",
+    "severity": "Info",
+    "status": null
+   }
+  ]
+ },
+ {
+  "file": "2022/ackee-blockchain-layerzero-stargate-report.pdf",
+  "year": 2022,
+  "slug": "layerzero-stargate",
+  "client": "Stargate DAO / Voting Escrow",
+  "project": "Audit",
+  "date": null,
+  "findings": []
+ },
+ {
+  "file": "2022/ackee-blockchain-neon-evm-report.pdf",
+  "year": 2022,
+  "slug": "neon-evm",
+  "client": "Neon EVM",
+  "project": "by Ackee Blockchain",
+  "date": null,
+  "findings": [
+   {
+    "id": "M1",
+    "title": "Selfdestruct early evaluation",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M2",
+    "title": "The emulation of the spl_associated_token_pr ogram will not work",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "L1",
+    "title": "Precompiled ecrecover behaves incorrectly",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "Differences in the system program emulation",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "I1",
+    "title": "Redundant account check",
+    "severity": "Info",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2022/ackee-blockchain-neon-spl-governance-report.pdf",
+  "year": 2022,
+  "slug": "neon-spl-governance",
+  "client": "Spl-governance",
+  "project": "by Ackee Blockchain",
+  "date": null,
+  "findings": [
+   {
+    "id": "C1",
+    "title": "Possibility to manipulate a voting process while using the fixed-weights addin",
+    "severity": "Critical",
+    "status": null
+   },
+   {
+    "id": "C2",
+    "title": "When using the addin- vesting (for realm), the first user will be able to decide on any proposal after his deposit",
+    "severity": "Critical",
+    "status": null
+   },
+   {
+    "id": "M1",
+    "title": "Possibility to decide on a proposal without a sufficient voting weight",
+    "severity": "Medium",
+    "status": null
+   }
+  ]
+ },
+ {
+  "file": "2022/ackee-blockchain-pendle-report.pdf",
+  "year": 2022,
+  "slug": "pendle",
+  "client": "May 24, 2022",
+  "project": "by Ackee Blockchain",
+  "date": null,
+  "findings": [
+   {
+    "id": "M1",
+    "title": "Insufficient data validation in PendleAaveV3SCY",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M2",
+    "title": "Integer overflow in Math library",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M3",
+    "title": "Usage of solc optimizer",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "W1",
+    "title": "Potential front-running of several withdraw and mint functions",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W2",
+    "title": "Exotic tokens",
+    "severity": "Warning",
+    "status": null
+   }
+  ]
+ },
+ {
+  "file": "2022/ackee-blockchain-reserve-report.pdf",
+  "year": 2022,
+  "slug": "reserve",
+  "client": "Protocol",
+  "project": "by Ackee Blockchain",
+  "date": null,
+  "findings": [
+   {
+    "id": "M1",
+    "title": "Unlimited allowance",
+    "severity": "Medium",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "M2",
+    "title": "Downcasting overflow",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M3",
+    "title": "Insufficient data validation",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "Code duplications",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W2",
+    "title": "Basket nonce double increment",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W3",
+    "title": "Enum to uint casting",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W4",
+    "title": "Wrong revert message",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W5",
+    "title": "Support for meta- transactions",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W6",
+    "title": "Usage of solc optimizer",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   }
+  ]
+ },
+ {
+  "file": "2022/ackee-blockchain-safe-report.pdf",
+  "year": 2022,
+  "slug": "safe",
+  "client": "Airdrop",
+  "project": "by Ackee Blockchain",
+  "date": null,
+  "findings": [
+   {
+    "id": "M1",
+    "title": "The variable redeemDeadline can be set to the past",
+    "severity": "Medium",
+    "status": null
+   }
+  ]
+ },
+ {
+  "file": "2022/ackee-blockchain-siren-amm-report.pdf",
+  "year": 2022,
+  "slug": "siren-amm",
+  "client": "3 February 2022",
+  "project": "by Ackee Blockchain",
+  "date": null,
+  "findings": []
+ },
+ {
+  "file": "2022/ackee-blockchain-trader-joe-boostedmasterchefjoe-report.pdf",
+  "year": 2022,
+  "slug": "trader-joe-boostedmasterchefjoe",
+  "client": "New BoostedMasterChefJoe",
+  "project": "18 March 2022",
+  "date": null,
+  "findings": [
+   {
+    "id": "H1",
+    "title": "Front-running set could lead to insolvency",
+    "severity": "High",
+    "status": null
+   },
+   {
+    "id": "M1",
+    "title": "pendingTokens may unexpectedly revert",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M2",
+    "title": "set performs sub before add",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M3",
+    "title": "Usage of solc optimizer",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "W1",
+    "title": "OpenZeppelin dependencies contain bugs",
+    "severity": "Warning",
+    "status": null
+   }
+  ]
+ },
+ {
+  "file": "2022/ackee-blockchain-trader-joe-report.pdf",
+  "year": 2022,
+  "slug": "trader-joe",
+  "client": "3 March 2022",
+  "project": "by Ackee Blockchain",
+  "date": null,
+  "findings": [
+   {
+    "id": "H1",
+    "title": "BoostedMasterChefJoe may get stuck due to an invariant violation",
+    "severity": "High",
+    "status": null
+   },
+   {
+    "id": "H2",
+    "title": "Transferring tokens to BoostedMasterChefJoe before",
+    "severity": "High",
+    "status": null
+   },
+   {
+    "id": "H3",
+    "title": "Many components lack data validation",
+    "severity": "High",
+    "status": null
+   },
+   {
+    "id": "H4",
+    "title": "Renounce ownership",
+    "severity": "High",
+    "status": null
+   },
+   {
+    "id": "H5",
+    "title": "setBoostedMasterChefJoe has insufficient data validation",
+    "severity": "High",
+    "status": null
+   }
+  ]
+ },
+ {
+  "file": "2022/ackee-blockchain-zunami-report.pdf",
+  "year": 2022,
+  "slug": "zunami",
+  "client": "18 February 2022",
+  "project": "by Ackee Blockchain",
+  "date": null,
+  "findings": []
+ },
+ {
+  "file": "2022/ackee-blockchain-zunami-uzd-report.pdf",
+  "year": 2022,
+  "slug": "zunami-uzd",
+  "client": "UZD",
+  "project": "by Ackee Blockchain",
+  "date": "26.9.2022",
+  "findings": [
+   {
+    "id": "H1",
+    "title": "Anybody can cause DoS of the protocol if the limits are set",
+    "severity": "High",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "H2",
+    "title": "Daily deposit/withdrawal limits can be violated",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "H3",
+    "title": "The previewWithdraw function does not include fee calculation",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "M1",
+    "title": "Fees can be set to 100% anytime",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M2",
+    "title": "Two-phase transfer of ownership",
+    "severity": "Medium",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2023/ackee-blockchain-astrid-finance-1-1-report.pdf",
+  "year": 2023,
+  "slug": "astrid-finance-1-1",
+  "client": "Finance",
+  "project": "by Ackee Blockchain",
+  "date": "23.10.2023",
+  "findings": [
+   {
+    "id": "M1",
+    "title": "The item from delegators array cannot be removed",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M2",
+    "title": "The array delegators can contain duplicates",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M3",
+    "title": "The initial _gonsPerFragment is too large",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M4",
+    "title": "Unbounded iteration over withdrawals may cause DoS",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M5",
+    "title": "User cannot withdraw staked token if the admin changes the whitelist flag",
+    "severity": "Medium",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2023/ackee-blockchain-brahma-console-v2-report.pdf",
+  "year": 2023,
+  "slug": "brahma-console-v2",
+  "client": "Console v2",
+  "project": "by Ackee Blockchain",
+  "date": "9.10.2023",
+  "findings": [
+   {
+    "id": "H1",
+    "title": "Console permanent denial of service",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "M1",
+    "title": "_isGuardBeingRemoved check dysfunctional",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "L1",
+    "title": "Console guard can be enabled with zero policy",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "Authorized addresses can not be deauthorized",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W2",
+    "title": "CallType different order than Safe Operation",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W3",
+    "title": "Registry addresses can not be changed",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   }
+  ]
+ },
+ {
+  "file": "2023/ackee-blockchain-cow-protocol-composablecow-extensiblefallbackhandler-report.pdf",
+  "year": 2023,
+  "slug": "cow-protocol-composablecow-extensiblefallbackhandler",
+  "client": "ComposableCoW &",
+  "project": "ExtensibleFallbackHandler",
+  "date": "4.8.2023",
+  "findings": [
+   {
+    "id": "M1",
+    "title": "Oracle data validation",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "L1",
+    "title": "Constructor data validation",
+    "severity": "Low",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W1",
+    "title": "GPv2Order data tampering",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W2",
+    "title": "Revert conditions inconsistency",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W3",
+    "title": "Vulnerable MerkleProof library",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W4",
+    "title": "GoodAfterTime order is missing the receiver address",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "I1",
+    "title": "Unnecessary SafeMath",
+    "severity": "Info",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2023/ackee-blockchain-everstake-staking-report.pdf",
+  "year": 2023,
+  "slug": "everstake-staking",
+  "client": "Ethereum Staking Protocol",
+  "project": "by Ackee Blockchain",
+  "date": "5.9.2023",
+  "findings": [
+   {
+    "id": "H1",
+    "title": "_simulateAutocompound can revert",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "H2",
+    "title": "DoS due to 0 pending deposits",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "H3",
+    "title": "Partial DoS due to interchange",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "H4",
+    "title": "DoS due to underflow",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "M1",
+    "title": "Missing whenWithdrawActive modifier",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M2",
+    "title": "Call to depositedBalanceOf reverts",
+    "severity": "Medium",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2023/ackee-blockchain-glitter-report.pdf",
+  "year": 2023,
+  "slug": "glitter",
+  "client": "EVM contracts",
+  "project": "by Ackee Blockchain",
+  "date": "10.5.2023",
+  "findings": [
+   {
+    "id": "M1",
+    "title": "Missing handling of a token shortage",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M2",
+    "title": "Problematic decimals",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "L1",
+    "title": "Vaults mapping logic",
+    "severity": "Low",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W1",
+    "title": "Lack of data validation in deposit function",
+    "severity": "Warning",
+    "status": "Partially fixed"
+   },
+   {
+    "id": "W2",
+    "title": "Lack of emits in state- changing functions",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "I1",
+    "title": "Missing parameters in NatSpec",
+    "severity": "Info",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2023/ackee-blockchain-ipor-mining-1.3-report.pdf",
+  "year": 2023,
+  "slug": "ipor-mining-1.3",
+  "client": "PowerIpor, LiquidityMining",
+  "project": "by Ackee Blockchain",
+  "date": null,
+  "findings": [
+   {
+    "id": "M1",
+    "title": "Reclaiming renounced ownership",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M2",
+    "title": "Renounce ownership risk",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M3",
+    "title": "Non-programatic approach for setting constants",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "Usage of solc optimizer",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "I1",
+    "title": "Unnecessary usage of post-inc",
+    "severity": "Info",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2023/ackee-blockchain-ipor-mining-report.pdf",
+  "year": 2023,
+  "slug": "ipor-mining",
+  "client": "PowerIpor, LiquidityMining",
+  "project": "by Ackee Blockchain",
+  "date": "21.9.2023",
+  "findings": [
+   {
+    "id": "M1",
+    "title": "Reclaiming renounced ownership",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M2",
+    "title": "Renounce ownership risk",
+    "severity": "Medium",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "M3",
+    "title": "Non-programatic approach for setting constants",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "Usage of solc optimizer",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I1",
+    "title": "Unnecessary usage of post-inc",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I2",
+    "title": "Inconsistent definition of iterator variables in for loops",
+    "severity": "Info",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2023/ackee-blockchain-ipor-protocol-1-4-report.pdf",
+  "year": 2023,
+  "slug": "ipor-protocol-1-4",
+  "client": "protocol core",
+  "project": "by Ackee Blockchain",
+  "date": "25.9.2023",
+  "findings": [
+   {
+    "id": "C1",
+    "title": "Profit & loss accounted twice when unwinding",
+    "severity": "Critical",
+    "status": "Fixed"
+   },
+   {
+    "id": "H1",
+    "title": "Unwinding formula",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "H2",
+    "title": "Broken reentrancy lock",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "M1",
+    "title": "Medium INTEREST_FROM_STRATEGY_BELO",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M2",
+    "title": "Inaccurate hypothetical interest formula",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M3",
+    "title": "Pool contribution is not updated when liquidity is redeemed",
+    "severity": "Medium",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2023/ackee-blockchain-ipor-protocol-report.pdf",
+  "year": 2023,
+  "slug": "ipor-protocol",
+  "client": "protocol core",
+  "project": "by Ackee Blockchain",
+  "date": "13.12.2023",
+  "findings": [
+   {
+    "id": "C1",
+    "title": "Profit & loss accounted twice when unwinding",
+    "severity": "Critical",
+    "status": "Fixed"
+   },
+   {
+    "id": "H1",
+    "title": "Unwinding formula",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "H2",
+    "title": "Broken reentrancy lock",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "M1",
+    "title": "Medium INTEREST_FROM_STRATEGY_BELO",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M2",
+    "title": "Inaccurate hypothetical interest formula",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M3",
+    "title": "Pool contribution is not updated when liquidity is redeemed",
+    "severity": "Medium",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2023/ackee-blockchain-looksrare-staking-v2-report.pdf",
+  "year": 2023,
+  "slug": "looksrare-staking-v2",
+  "client": "Staking V2",
+  "project": "by Ackee Blockchain",
+  "date": "20.11.2023",
+  "findings": [
+   {
+    "id": "H1",
+    "title": "Anyone can prevent other users from getting rewards",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "M1",
+    "title": "WETH sent to the staking can be locked forever",
+    "severity": "Medium",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "M2",
+    "title": "Missing data validation for setNewRewardsDistribution",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M3",
+    "title": "The reward duration can be set as a zero",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "L1",
+    "title": "Zero-address checks in constructors",
+    "severity": "Low",
+    "status": "Acknowledged"
+   }
+  ]
+ },
+ {
+  "file": "2023/ackee-blockchain-monerium-smart-contracts-report.pdf",
+  "year": 2023,
+  "slug": "monerium-smart-contracts",
+  "client": "Smart contracts",
+  "project": "by Ackee Blockchain",
+  "date": "22.8.2023",
+  "findings": [
+   {
+    "id": "M1",
+    "title": "Access control architecture",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M2",
+    "title": "Renounce ownership",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M3",
+    "title": "Weak ownership",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M4",
+    "title": "Unchecked return values",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M5",
+    "title": "Missing decimals validation",
+    "severity": "Medium",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "L1",
+    "title": "Missing validations",
+    "severity": "Low",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W1",
+    "title": "Impossible to remove bridgeFrontend",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W2",
+    "title": "Unprotected functions",
+    "severity": "Warning",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2023/ackee-blockchain-ovn-core-report.pdf",
+  "year": 2023,
+  "slug": "ovn-core",
+  "client": "Core",
+  "project": "by Ackee Blockchain",
+  "date": "3.3.2023",
+  "findings": [
+   {
+    "id": "M1",
+    "title": "Unchecked return values for token transfers",
+    "severity": "Medium",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "M2",
+    "title": "Divison by zero if parameters are not set",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "Usage of solc optimizer",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W2",
+    "title": "Wide Solidity pragma usage",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W3",
+    "title": "For cycle in the payout function can revert",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I1",
+    "title": "Inconsistent usage of msg.sender over _msgSender",
+    "severity": "Info",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2023/ackee-blockchain-ovn-ets-report.pdf",
+  "year": 2023,
+  "slug": "ovn-ets",
+  "client": "StrategyUs3UsdcWeth",
+  "project": "by Ackee Blockchain",
+  "date": "3.3.2023",
+  "findings": [
+   {
+    "id": "M1",
+    "title": "Missing data validation",
+    "severity": "Medium",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "M2",
+    "title": "Usage of deprecated function",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M3",
+    "title": "Empty receive",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "Usage of solc optimizer",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I1",
+    "title": "Borrow module is missing implementation for claiming rewards",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I2",
+    "title": "Documentation",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I3",
+    "title": "Unused function parameter",
+    "severity": "Info",
+    "status": "Acknowledged"
+   }
+  ]
+ },
+ {
+  "file": "2023/ackee-blockchain-safe-4337-module-report-fix.pdf",
+  "year": 2023,
+  "slug": "safe-4337-module-report-fix",
+  "client": "ERC-4337 Module",
+  "project": "by Ackee Blockchain",
+  "date": "8.11.2023",
+  "findings": [
+   {
+    "id": "W1",
+    "title": "Lack of data validation in the constructor",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W2",
+    "title": "Usage of solc optimizer",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I1",
+    "title": "Naming convention does not follow ERC-4337 standard",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I2",
+    "title": "Missing underscore in the internal function",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I3",
+    "title": "Contract name is not equal to file name",
+    "severity": "Info",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2023/ackee-blockchain-safe-report.pdf",
+  "year": 2023,
+  "slug": "safe",
+  "client": "Contracts 1.4.0",
+  "project": "by Ackee Blockchain",
+  "date": "28.3.2023",
+  "findings": [
+   {
+    "id": "M1",
+    "title": "Broken guard can cause DoS",
+    "severity": "Medium",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "M2",
+    "title": "Lack of contract check",
+    "severity": "Medium",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "L1",
+    "title": "Error-prone proxy constructor",
+    "severity": "Low",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W1",
+    "title": "Usage of delegatecalls",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W2",
+    "title": "Fallback handler can be set to address(this)",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W3",
+    "title": "Removed owner's stored hash",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W4",
+    "title": "Singleton address at slot 0",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   }
+  ]
+ },
+ {
+  "file": "2023/ackee-blockchain-solady-report.pdf",
+  "year": 2023,
+  "slug": "solady",
+  "client": "Tokens & Utils Selection",
+  "project": "by Ackee Blockchain",
+  "date": "30.05.2023",
+  "findings": [
+   {
+    "id": "H1",
+    "title": "ERC-1155 _setApprovalForAll emits",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "M1",
+    "title": "ERC-1155 safe transfer re-entrancy",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "ERC-1155 safe transfer hooks order inconsistency",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W2",
+    "title": "EIP-712 parameters cannot be set",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W3",
+    "title": "ERC-20 mint to zero address",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   }
+  ]
+ },
+ {
+  "file": "2024/ackee-blockchain-axelar-interchain-token-service-report.pdf",
+  "year": 2024,
+  "slug": "axelar-interchain-token-service",
+  "client": "Interchain Token Service",
+  "project": "by Ackee Blockchain",
+  "date": "11.4.2024",
+  "counts": {
+   "critical": 2,
+   "high": 4,
+   "medium": 11,
+   "low": 6,
+   "warning": 32,
+   "info": 22
+  },
+  "findings": [
+   {
+    "id": "L1",
+    "title": "Missing validations",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "Duplicated code",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W2",
+    "title": "Malicious token registration",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W3",
+    "title": "Identical function body",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W4",
+    "title": "Unused internal functions",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W5",
+    "title": "Usage of solc optimizer",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   }
+  ]
+ },
+ {
+  "file": "2024/ackee-blockchain-breederdao-token-migrator-report.pdf",
+  "year": 2024,
+  "slug": "breederdao-token-migrator",
+  "client": "BreederDAO",
+  "project": "Token migrator",
+  "date": "22.11.2024",
+  "counts": {
+   "critical": 0,
+   "high": 1,
+   "medium": 1,
+   "low": 3,
+   "warning": 3,
+   "info": 4,
+   "total": 12
+  },
+  "findings": [
+   {
+    "id": "H1",
+    "title": "Precision misconfiguration",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "M1",
+    "title": "renounceOwnership locks token",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "L1",
+    "title": "Locked ether",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "L2",
+    "title": "Fixed conversion rate arbitrage",
+    "severity": "Low",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "L3",
+    "title": "Two step ownership is not used",
+    "severity": "Low",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W1",
+    "title": "Event emits hash",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W2",
+    "title": "Burn is not used during token migration",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W3",
+    "title": "Unused safeERC20",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "I1",
+    "title": "Check approval once to save gas",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I2",
+    "title": "Natspec is missing",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I3",
+    "title": "Inconsistent filename",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I4",
+    "title": "String error used instead of custom error",
+    "severity": "Info",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2024/ackee-blockchain-candide-social-recovery-report.pdf",
+  "year": 2024,
+  "slug": "candide-social-recovery",
+  "client": "Social Recovery Module",
+  "project": "by Ackee Blockchain",
+  "date": "14.6.2024",
+  "findings": [
+   {
+    "id": "M1",
+    "title": "Other modules can be used to gain ownership of the wallet",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "Confirmed hashes stay in storage",
+    "severity": "Warning",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2024/ackee-blockchain-catalyst-generalised-incentives-report.pdf",
+  "year": 2024,
+  "slug": "catalyst-generalised-incentives",
+  "client": "Generalised Incentives",
+  "project": "by Ackee Blockchain",
+  "date": "21.06.2024",
+  "findings": [
+   {
+    "id": "C1",
+    "title": "Fake escrow can craft ACK packets with any messageIdentifier and",
+    "severity": "Critical",
+    "status": "Fixed"
+   },
+   {
+    "id": "M1",
+    "title": "Fee recipient addresses are not validated against the zero address",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M2",
+    "title": "Insufficient validation of a disabled route may lead to the locked Ether",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M3",
+    "title": "MessageDelivered event is used for both successful and failed calls",
+    "severity": "Medium",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2024/ackee-blockchain-hyperlend-protocol-report.pdf",
+  "year": 2024,
+  "slug": "hyperlend-protocol",
+  "client": "Hyperlend",
+  "project": "Protocol",
+  "date": "24.3.2025",
+  "counts": {
+   "critical": 1,
+   "high": 1,
+   "medium": 13,
+   "low": 8,
+   "warning": 11,
+   "info": 10,
+   "total": 44
+  },
+  "findings": [
+   {
+    "id": "C1",
+    "title": "No revert on stale Chainlink price",
+    "severity": "Critical",
+    "status": "Fixed"
+   },
+   {
+    "id": "H1",
+    "title": "Possible locked tokens",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "M1",
+    "title": "Incorrect proposal ID emitted",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M2",
+    "title": "Missing support for bridging native tokens",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M3",
+    "title": "Arbitrary token transfer through unrestricted refund function",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M4",
+    "title": "Incorrect token balance check leading to failed position closures",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M5",
+    "title": "Divide before multiply in openPosition function",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M6",
+    "title": "Missing payable modifier",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M7",
+    "title": "minAmountOut calculation too restrictive",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M8",
+    "title": "Inconsistent token symbol formatting",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M9",
+    "title": "Missing token validation in bridge initiation",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M10",
+    "title": "SafeERC20 not used",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M11",
+    "title": "Native transfer revert out-of-gas",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M12",
+    "title": "WalletBalanceProvider native tokens lockup",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M13",
+    "title": "Missing Chainlink price feed validation",
+    "severity": "Medium",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "L1",
+    "title": "Missing swap deadline protection",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "L2",
+    "title": "Try/catch may still revert",
+    "severity": "Low",
+    "status": "Partially fixed"
+   },
+   {
+    "id": "L3",
+    "title": "Unsatisfiable condition on closing positions with flashloans",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "L4",
+    "title": "Incorrect error messages",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "L5",
+    "title": "Missing receive function for native token handling",
+    "severity": "Low",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "L6",
+    "title": "Missing queued transaction verification in cancelTransaction",
+    "severity": "Low",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "L7",
+    "title": "Same transaction can be queued multiple times",
+    "severity": "Low",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "L8",
+    "title": "Native token recovery can be bypassed",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "Missing check to catch underflow error",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W2",
+    "title": "Double listing proposal ID",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W3",
+    "title": "Case insensitive import",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W4",
+    "title": "Hardhat console imports",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W5",
+    "title": "Unused state variables in StrategyManager",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W6",
+    "title": "Missing zero address validation",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W7",
+    "title": "Lack of events",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W8",
+    "title": "Missing proposal existence validation",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W9",
+    "title": "Potential negative exponent in CHAINLINK_NORMALIZATION",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W10",
+    "title": "Incorrect token balance used for debt value calculation",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W11",
+    "title": "Incorrect interface usage for debt token",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I1",
+    "title": "Missing underscore in internal function name",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I2",
+    "title": "Incorrect variable naming due to typo",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I3",
+    "title": "Unused Ownable inheritance",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I4",
+    "title": "Inconsistent visibility for _reversePath function",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I5",
+    "title": "getUserAccountData function reverts when token price is zero",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I6",
+    "title": "getUserPairs returns an array with empty positions",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I7",
+    "title": "Unused swapPath parameter in SwapParams struct",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I8",
+    "title": "Unused function with potential data truncation risk",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I9",
+    "title": "Incorrect documentation",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I10",
+    "title": "Variables can be immutable",
+    "severity": "Info",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2024/ackee-blockchain-lido-community-staking-module-report.pdf",
+  "year": 2024,
+  "slug": "lido-community-staking-module",
+  "client": "Lido",
+  "project": "Community Staking Module",
+  "date": "14.10.2024",
+  "counts": {
+   "critical": 0,
+   "high": 0,
+   "medium": 1,
+   "low": 8,
+   "warning": 16,
+   "info": 14,
+   "total": 39
+  },
+  "findings": [
+   {
+    "id": "M1",
+    "title": "Non-optimistic vetting & unbonded keys bad accounting",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "L1",
+    "title": "Check for fastLane member can be bypassed while consensus disabled",
+    "severity": "Low",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "L2",
+    "title": "Discard logic of report may never be used",
+    "severity": "Low",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "L3",
+    "title": "Single leaf rewards pulling",
+    "severity": "Low",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "L4",
+    "title": "Execution layer stealing settlement revert",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "L5",
+    "title": "Strict msg.value check",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "L6",
+    "title": "Execution layer rewards stealing settlement not resetting bond curve",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "L7",
+    "title": "Bad targetLimit accounting in getNodeOperatorSummary",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "L8",
+    "title": "Depositable keys count not updated in normalizeQueue",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "Versioned contracts can be initialized to zero version",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W2",
+    "title": "Inconsistencies in setting consensus version in BaseOracle",
+    "severity": "Warning",
+    "status": "Partially fixed"
+   },
+   {
+    "id": "W3",
+    "title": "targetLimitMode loose check in updateTargetValidatorsLimit s",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W4",
+    "title": "Inconsistent _onlyRecoverer function",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W5",
+    "title": "Fixed withdrawal credentials in CSVerifier",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W6",
+    "title": "Dirty memory bytes in Validator SSZ serialization",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W7",
+    "title": "Permissionless queue clearing",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W8",
+    "title": "Missing curveId check",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W9",
+    "title": "Node operator may withdraw before execution layer stealing reported",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W10",
+    "title": "processOracleReport check prevents fixing mistakes",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W11",
+    "title": "targetLimitMode set to 0 not clearing targetLimit",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W12",
+    "title": "Permissionless unpausable functions",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W13",
+    "title": "Unchecked blocks",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W14",
+    "title": "EIP-7002 mandatory for CSM",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W15",
+    "title": "Event inconsistencies",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W16",
+    "title": "depositable > enqueued blocking Staking Router",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "I1",
+    "title": "HashConsensus condition never met",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I2",
+    "title": "type GIndex should have pow() function available",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I3",
+    "title": "CSBondCore._claimStETH function unnecessarily calls the _ethByShares function when emitting event",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I4",
+    "title": "AssetRecoverer does not allow specifying the amount in the recoverEther function",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I5",
+    "title": "Interfaces outside of dedicated folder",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I6",
+    "title": "HashConsensus should inherit from IConsensusContract",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I7",
+    "title": "Redundant whenPaused check",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I8",
+    "title": "pullFeeRewards does not update depositable keys count",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I9",
+    "title": "Info CSBondCore._getClaimableBon",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I10",
+    "title": "State variable read multiple times",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I11",
+    "title": "Inconsistent higher bits clearing in QueueLib",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I12",
+    "title": "QueueLib.clean return last index of cleared item",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I13",
+    "title": "Unused code",
+    "severity": "Info",
+    "status": "Partially fixed"
+   },
+   {
+    "id": "I14",
+    "title": "Incorrect documentation & typos",
+    "severity": "Info",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2024/ackee-blockchain-lido-simple-delegation-report.pdf",
+  "year": 2024,
+  "slug": "lido-simple-delegation",
+  "client": "Simple Delegation",
+  "project": "by Ackee Blockchain",
+  "date": "05.07.2024",
+  "findings": [
+   {
+    "id": "W1",
+    "title": "Usage of solc optimizer",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W2",
+    "title": "Delegation does not expire",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W3",
+    "title": "The initializer can be front-run",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W4",
+    "title": "The initializer does not have validations for the correctness of _token",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W5",
+    "title": "Declaration shadowing",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W6",
+    "title": "Unused function parameters",
+    "severity": "Warning",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2024/ackee-blockchain-lido-staking-router-v2-report.pdf",
+  "year": 2024,
+  "slug": "lido-staking-router-v2",
+  "client": "Lido",
+  "project": "Staking Router V2",
+  "date": "14.10.2024",
+  "counts": {
+   "critical": 0,
+   "high": 0,
+   "medium": 0,
+   "low": 3,
+   "warning": 2,
+   "info": 2,
+   "total": 7
+  },
+  "findings": [
+   {
+    "id": "L1",
+    "title": "Overflow on type casting",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "L2",
+    "title": "Potential revert on underflow",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "L3",
+    "title": "The clearNodeOperatorPenalty",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "Pausing deposits is susceptible to replay",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W2",
+    "title": "Refunding validators can cause future failed exits unpenalized",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I1",
+    "title": "Missing event on clearNodeOperatorPenalty",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I2",
+    "title": "Typos",
+    "severity": "Info",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2024/ackee-blockchain-lido-steth-optimism-report.pdf",
+  "year": 2024,
+  "slug": "lido-steth-optimism",
+  "client": "stETH on Optimism",
+  "project": "by Ackee Blockchain",
+  "date": "18.06.2024",
+  "findings": [
+   {
+    "id": "L1",
+    "title": "Insufficient token rate precision",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "L2",
+    "title": "unwrap inconsistent tokens amount in event",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "Usage of solc optimizer",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W2",
+    "title": "ERC-20 transferFrom emits Approval",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W3",
+    "title": "False comments",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W4",
+    "title": "Limited ERC-2612 use- case with ERC-1271",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W5",
+    "title": "Use of a deprecated function",
+    "severity": "Warning",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2024/ackee-blockchain-lido-stonks-report.pdf",
+  "year": 2024,
+  "slug": "lido-stonks",
+  "client": "Stonks",
+  "project": "by Ackee Blockchain",
+  "date": "18.3.2024",
+  "findings": [
+   {
+    "id": "M1",
+    "title": "SafeERC20 not used for approve",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "MIN_POSSIBLE_BALANCE inadequate logic",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W2",
+    "title": "Chainlink feed registry mainnet-only",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W3",
+    "title": "Warning InvalidExpectedOutAmount",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W4",
+    "title": "Stablecoins assumed stable",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I1",
+    "title": "Unused code",
+    "severity": "Info",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2024/ackee-blockchain-monerium-smart-contracts-report.pdf",
+  "year": 2024,
+  "slug": "monerium-smart-contracts",
+  "client": "Smart contracts",
+  "project": "by Ackee Blockchain",
+  "date": "27.2.2024",
+  "findings": [
+   {
+    "id": "M1",
+    "title": "Access control architecture",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M2",
+    "title": "Renounce ownership",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M3",
+    "title": "Weak ownership",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M4",
+    "title": "Unchecked return values",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M5",
+    "title": "Missing decimals validation",
+    "severity": "Medium",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "L1",
+    "title": "Missing validations",
+    "severity": "Low",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W1",
+    "title": "Impossible to remove bridgeFrontend",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W2",
+    "title": "Unprotected functions",
+    "severity": "Warning",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2024/ackee-blockchain-monerium-v2-report.pdf",
+  "year": 2024,
+  "slug": "monerium-v2",
+  "client": "V2",
+  "project": "by Ackee Blockchain",
+  "date": "13.6.2024",
+  "findings": [
+   {
+    "id": "H1",
+    "title": "Anyone can bypass validator rules",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "H2",
+    "title": "Token frontend can impersonate anyone",
+    "severity": "High",
+    "status": null
+   },
+   {
+    "id": "M1",
+    "title": "Insufficient signature validation",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "L1",
+    "title": "Insufficient data validation",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "Missing constructor allows to call initialize on implementation",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W2",
+    "title": "Renounce ownership",
+    "severity": "Warning",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2024/ackee-blockchain-pwn-protocol-report.pdf",
+  "year": 2024,
+  "slug": "pwn-protocol",
+  "client": "PWN",
+  "project": "Protocol",
+  "date": "20.12.2024",
+  "counts": {
+   "critical": 2,
+   "high": 0,
+   "medium": 5,
+   "low": 1,
+   "warning": 3,
+   "info": 2,
+   "total": 13
+  },
+  "findings": [
+   {
+    "id": "C1",
+    "title": "Loan refinancing reentrancy",
+    "severity": "Critical",
+    "status": "Fixed"
+   },
+   {
+    "id": "C2",
+    "title": "Incorrect optimization in loan refinancing",
+    "severity": "Critical",
+    "status": "Fixed"
+   },
+   {
+    "id": "M1",
+    "title": "Chainlink common denominator bad logic",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M2",
+    "title": "Outdated/reverting Chainlink feed causes DoS",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M3",
+    "title": "Non-upgradable base contracts",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M4",
+    "title": "Incorrect EIP-712 typehash",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "L1",
+    "title": "Decimal detection may lead to unexpected reverts",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "Older versions of Aave and Compound not supported",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W2",
+    "title": "creditPerCollateralUnit division by zero",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W3",
+    "title": "_checkTransfer sender and receiver collision",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "I1",
+    "title": "revokeNonces nonce space can be cached",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I2",
+    "title": "LoanDefaulted(uint40) error parameter not named",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "M5",
+    "title": "Incorrect EIP-712 data encoding",
+    "severity": "Medium",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2024/ackee-blockchain-rhinestone-core-modules-report.pdf",
+  "year": 2024,
+  "slug": "rhinestone-core-modules",
+  "client": "Rhinestone",
+  "project": "Core Modules",
+  "date": "3.10.2024",
+  "counts": {
+   "critical": 0,
+   "high": 7,
+   "medium": 4,
+   "low": 6,
+   "warning": 10,
+   "info": 9,
+   "total": 36
+  },
+  "findings": [
+   {
+    "id": "H1",
+    "title": "Removing from a wrong array of sigs in removeSigHook",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "H2",
+    "title": "Missing threshold checks",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "H3",
+    "title": "OwnableExecutor locked Ether",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "H4",
+    "title": "ERC-4337 restricted storage access",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "H5",
+    "title": "Nominee have limited access",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "H6",
+    "title": "Externally increasable borrower’s nonce",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "H7",
+    "title": "ERC-3156 flashloans implementation",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "M1",
+    "title": "Missing sqrtPriceLimitX96 check",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M2",
+    "title": "Removing different address",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M3",
+    "title": "Missing module type condition",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "L1",
+    "title": "HookMultiPlexer with no hooks",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "L2",
+    "title": "flashLoan front-run",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "L3",
+    "title": "Unsafe ERC-20 calls",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "L4",
+    "title": "Missing initialized check in SentinelList",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "L5",
+    "title": "Missing deletion of execution element",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "L6",
+    "title": "Excluding list element",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "TODOs in module HookMultiPlexer",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W2",
+    "title": "MultiFactor duplicate validators",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W3",
+    "title": "Missing clearTrustedForwarder call",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W4",
+    "title": "SchedulingBase executions count validation",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W5",
+    "title": "Missing zero address check",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W6",
+    "title": "Missing value check in ERC-20 transfers",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W7",
+    "title": "Missing array length validation",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "I1",
+    "title": "Redundant assignments in SentinelList",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I2",
+    "title": "Proposal for refactoring HookMultiPlexer",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I3",
+    "title": "AutoSavings percentage precision",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I4",
+    "title": "Unused code",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I5",
+    "title": "Typos and incorrect documentation",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I6",
+    "title": "Missing function restriction",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I7",
+    "title": "Unused variable",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I8",
+    "title": "Internal functions missing prefix",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I9",
+    "title": "Missing events",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "M4",
+    "title": "Missing precision in price ratio decimals",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "W8",
+    "title": "Missing deinitalization for swap router when uninstalling",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W9",
+    "title": "Uniswap is not deployed on some chains",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W10",
+    "title": "Contract naming",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   }
+  ]
+ },
+ {
+  "file": "2024/ackee-blockchain-rhinestone-registry-report.pdf",
+  "year": 2024,
+  "slug": "rhinestone-registry",
+  "client": "Module Registry",
+  "project": "by Ackee Blockchain",
+  "date": "3.7.2024",
+  "findings": [
+   {
+    "id": "H1",
+    "title": "threshold = 1 optimization DoS",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "M1",
+    "title": "Arbitrary call on factory",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M2",
+    "title": "Attesters are not de- duplicated",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M3",
+    "title": "registerModule front- running",
+    "severity": "Medium",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "M4",
+    "title": "trustAttesters downcast",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "L1",
+    "title": "Resolver one-step ownership transfer",
+    "severity": "Low",
+    "status": "Acknowledged"
+   }
+  ]
+ },
+ {
+  "file": "2024/ackee-blockchain-rhinestone-safe7579-report.pdf",
+  "year": 2024,
+  "slug": "rhinestone-safe7579",
+  "client": "Safe7579",
+  "project": "by Ackee Blockchain",
+  "date": "5.7.2024",
+  "findings": [
+   {
+    "id": "C1",
+    "title": "ERC-4337 counterfactual address can be stolen",
+    "severity": "Critical",
+    "status": "Fixed"
+   },
+   {
+    "id": "H1",
+    "title": "initializeAccount vulnerable to front-running",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "H2",
+    "title": "Executors cannot be used",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "M1",
+    "title": "Missing event and onInstall call in _initModules",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M2",
+    "title": "Medium BatchedExecUtil._tryExecute",
+    "severity": "Medium",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2024/ackee-blockchain-sollightning-report.pdf",
+  "year": 2024,
+  "slug": "sollightning",
+  "client": "Security Audit",
+  "project": "by Ackee Blockchain",
+  "date": "12.1.2024",
+  "findings": [
+   {
+    "id": "C1",
+    "title": "Initializer can lose refundable fee",
+    "severity": "Critical",
+    "status": "Fixed"
+   },
+   {
+    "id": "C2",
+    "title": "Transaction hash uniqueness not guaranteed",
+    "severity": "Critical",
+    "status": "Fixed"
+   },
+   {
+    "id": "C3",
+    "title": "Possibility to lock funds",
+    "severity": "Critical",
+    "status": "Fixed"
+   },
+   {
+    "id": "M1",
+    "title": "Artificial reputation increase",
+    "severity": "Medium",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "M2",
+    "title": "Number of confirmations not limited",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M3",
+    "title": "Unchecked token account",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M4",
+    "title": "Multiple lock-times",
+    "severity": "Medium",
+    "status": "Acknowledged"
+   }
+  ]
+ },
+ {
+  "file": "2024/ackee-blockchain-stable-labs-report.pdf",
+  "year": 2024,
+  "slug": "stable-labs",
+  "client": "Token & Treasury contracts",
+  "project": "by Ackee Blockchain",
+  "date": "19.7.2024",
+  "findings": [
+   {
+    "id": "H1",
+    "title": "Wipe logic does not work",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "H2",
+    "title": "Locked tokens due to missing approval",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "M1",
+    "title": "Renounce ownership",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "L1",
+    "title": "Revert inconsistency on transfer",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "L2",
+    "title": "Double-entrypoint for the initialize function",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "L3",
+    "title": "Missing events",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "Inconsistent usage of msg.sender and _msgSender()",
+    "severity": "Warning",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2024/ackee-blockchain-wormhole-worldcoin-world-id-state-root-bridge-report.pdf",
+  "year": 2024,
+  "slug": "wormhole-worldcoin-world-id-state-root-bridge",
+  "client": "Wormhole",
+  "project": "Worldcoin World ID State Root Bridge",
+  "date": "2.10.2024",
+  "counts": {
+   "critical": 0,
+   "high": 1,
+   "medium": 2,
+   "low": 0,
+   "warning": 1,
+   "info": 1,
+   "total": 5
+  },
+  "findings": [
+   {
+    "id": "H1",
+    "title": "The latest available root may be inactive and potentially undesirably removed",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "M1",
+    "title": "Possible arithemtic overflow during root is_active check",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M2",
+    "title": "Missing mut constraint",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "Possible Reinitialization",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "I1",
+    "title": "Signature Malleability due to accepting S values with high and also low order",
+    "severity": "Info",
+    "status": "Acknowledged"
+   }
+  ]
+ },
+ {
+  "file": "2024/ackee-blockchain-zkemail-email-recovery-report.pdf",
+  "year": 2024,
+  "slug": "zkemail-email-recovery",
+  "client": "Email Recovery",
+  "project": "by Ackee Blockchain",
+  "date": "5.8.2024",
+  "counts": {
+   "critical": 0,
+   "high": 2,
+   "medium": 5,
+   "low": 3,
+   "warning": 7,
+   "info": 10,
+   "total": 27
+  },
+  "findings": [
+   {
+    "id": "H1",
+    "title": "Multiple vulnerabilities in recovery configuration process",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "H2",
+    "title": "Premature guardian configuration update in addGuardian function",
+    "severity": "High",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2025/ackee-blockchain-aave-umbrella-report.pdf",
+  "year": 2025,
+  "slug": "aave-umbrella",
+  "client": "Aave",
+  "project": "Umbrella",
+  "date": "18.3.2025",
+  "counts": {
+   "critical": 0,
+   "high": 0,
+   "medium": 1,
+   "low": 2,
+   "warning": 2,
+   "info": 4,
+   "total": 9
+  },
+  "findings": [
+   {
+    "id": "M1",
+    "title": "Possible shares inflation",
+    "severity": "Medium",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "L1",
+    "title": "Frequent claiming of rewards can lead to losses",
+    "severity": "Low",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "L2",
+    "title": "The latestAnswer function reverts after slashing configuration removal",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "Inconsistent usage of _msgSender() over msg.sender",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W2",
+    "title": "Missing validation of the upper bound in validateTargetLiquidity",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "I1",
+    "title": "Typos",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I2",
+    "title": "Unused using-for directive",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I3",
+    "title": "Permit error handling",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I4",
+    "title": "The same suffix is used for name and symbol",
+    "severity": "Info",
+    "status": "Acknowledged"
+   }
+  ]
+ },
+ {
+  "file": "2025/ackee-blockchain-bitdca-staking-contracts-report.pdf",
+  "year": 2025,
+  "slug": "bitdca-staking-contracts",
+  "client": "BitDCA",
+  "project": "Staking contracts",
+  "date": "18.9.2025",
+  "counts": {
+   "critical": 0,
+   "high": 3,
+   "medium": 2,
+   "low": 6,
+   "warning": 7,
+   "info": 7,
+   "total": 25
+  },
+  "findings": [
+   {
+    "id": "H1",
+    "title": "Inverted logic in NFT transfer hook",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "H2",
+    "title": "The distributeRewards function is flawed",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "H3",
+    "title": "The project is not compatible with smart accounts",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "M1",
+    "title": "Hardcoded Decimal Assumptions",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M2",
+    "title": "Stake amount restriction can be bypassed",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "L1",
+    "title": "Unsafe ERC20 Operations",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "L2",
+    "title": "Inconsistent Access Control",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "L3",
+    "title": "Max stake amount can be exceeded",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "L4",
+    "title": "Missing Events for Critical State Changess",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "L5",
+    "title": "Missing Pause Modifier on Reward Distribution",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "L6",
+    "title": "Mint function is performing safe mint",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "Affiliate program integration",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W2",
+    "title": "Insufficient Data Validation",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W3",
+    "title": "Potential lack of funds",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W4",
+    "title": "Potential reentrancy due to NFT hook",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W5",
+    "title": "Uninitialized variables and roles",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W6",
+    "title": "Unknown swap conditions",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "I1",
+    "title": "Code duplication",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I2",
+    "title": "Division by Zero in Reward Calculation",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I3",
+    "title": "Ambiguous error messages",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I4",
+    "title": "Use of magic numbers",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I5",
+    "title": "Missing documentation",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I6",
+    "title": "Typos",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I7",
+    "title": "Unused variables",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "W7",
+    "title": "Potential price manipulation on rewards distribution",
+    "severity": "Warning",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2025/ackee-blockchain-cian-yield-layer-report.pdf",
+  "year": 2025,
+  "slug": "cian-yield-layer",
+  "client": "Cian",
+  "project": "Yield Layer",
+  "date": "14.1.2025",
+  "counts": {
+   "critical": 0,
+   "high": 0,
+   "medium": 3,
+   "low": 4,
+   "warning": 9,
+   "info": 10,
+   "total": 26
+  },
+  "findings": [
+   {
+    "id": "M1",
+    "title": "Invalid calculations due to intermediary division",
+    "severity": "Medium",
+    "status": "Partially fixed"
+   },
+   {
+    "id": "M2",
+    "title": "Pool state variables have insufficient data validation",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M3",
+    "title": "Users have almost no control over their deposited funds",
+    "severity": "Medium",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "L1",
+    "title": "Double-entrypoint initialize functions",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "L2",
+    "title": "Using transfer instead of call",
+    "severity": "Low",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "L3",
+    "title": "Missing initializers on constructors",
+    "severity": "Low",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "L4",
+    "title": "Strategy Position Limit Calculation Inaccuracy",
+    "severity": "Low",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W1",
+    "title": "Strict equality check for balances",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W2",
+    "title": "Potential depeg of ETH- based assets",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W3",
+    "title": "Vault is not ERC4626 compliant",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W4",
+    "title": "Protocol owner can set arbitrary exchange price to pools",
+    "severity": "Warning",
+    "status": "Partially fixed"
+   },
+   {
+    "id": "W5",
+    "title": "Pitfalls of the Ownable contract",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W6",
+    "title": "Protocol owner can artificially mint Vault shares",
+    "severity": "Warning",
+    "status": "Partially fixed"
+   },
+   {
+    "id": "W7",
+    "title": "Underflow can cause DoS in confirmWithdrawal",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W8",
+    "title": "Users are not able to request more than one withdrawal",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W9",
+    "title": "Potential issues with retrieving borrow and supply caps",
+    "severity": "Warning",
+    "status": "Partially fixed"
+   },
+   {
+    "id": "I1",
+    "title": "The function can be declared as a view function",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I2",
+    "title": "Missing documentation",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I3",
+    "title": "Typos and incorrect NatSpec comments",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I4",
+    "title": "Missing underscore in internal function’s name",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I5",
+    "title": "Modifier consistency on access controls",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I6",
+    "title": "Unused variable",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I7",
+    "title": "Unused using-for directives",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I8",
+    "title": "Unused imports",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I9",
+    "title": "Unused events",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I10",
+    "title": "Unchecked return value for OFT receipt",
+    "severity": "Info",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2025/ackee-blockchain-cow-flash-loan-router-report.pdf",
+  "year": 2025,
+  "slug": "cow-flash-loan-router",
+  "client": "CoW",
+  "project": "Flash Loan Router",
+  "date": "26.3.2025",
+  "counts": {
+   "critical": 0,
+   "high": 0,
+   "medium": 0,
+   "low": 0,
+   "warning": 1,
+   "info": 3,
+   "total": 4
+  },
+  "findings": [
+   {
+    "id": "W1",
+    "title": "Missing events",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "I1",
+    "title": "Documentation errors",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I2",
+    "title": "Aave flash loan call optimization",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I3",
+    "title": "Missing view in interfaces",
+    "severity": "Info",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2025/ackee-blockchain-everstake-eth2-batch-deposit-report.pdf",
+  "year": 2025,
+  "slug": "everstake-eth2-batch-deposit",
+  "client": "Everstake",
+  "project": "ETH2 Batch Deposit Contract",
+  "date": "21.11.2025",
+  "counts": {
+   "critical": 0,
+   "high": 0,
+   "medium": 0,
+   "low": 0,
+   "warning": 0,
+   "info": 2,
+   "total": 2
+  },
+  "findings": [
+   {
+    "id": "I1",
+    "title": "Limited deposit validation",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I2",
+    "title": "Missing cumulative deposit",
+    "severity": "Info",
+    "status": null
+   }
+  ]
+ },
+ {
+  "file": "2025/ackee-blockchain-fluidkey-earn-module-report.pdf",
+  "year": 2025,
+  "slug": "fluidkey-earn-module",
+  "client": "Fluidkey",
+  "project": "Earn module",
+  "date": "4.3.2025",
+  "counts": {
+   "critical": 0,
+   "high": 1,
+   "medium": 1,
+   "low": 0,
+   "warning": 3,
+   "info": 4,
+   "total": 9
+  },
+  "findings": [
+   {
+    "id": "H1",
+    "title": "Cross-chain replay attack vulnerability",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "M1",
+    "title": "MAX_TOKENS limit bypass via setConfig leading to unintended module persistence",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "Unchecked return value",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W2",
+    "title": "Module installation allows empty configuration",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W3",
+    "title": "Misleading event in deleteConfig",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "I1",
+    "title": "Variable can be immutable",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I2",
+    "title": "Incorrect usage of immutable instead of constant",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I3",
+    "title": "Misleading documentation",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I4",
+    "title": "Unnecessary external call",
+    "severity": "Info",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2025/ackee-blockchain-greenhood-contracts-report.pdf",
+  "year": 2025,
+  "slug": "greenhood-contracts",
+  "client": "Greenhood",
+  "project": "Contracts",
+  "date": "18.8.2025",
+  "counts": {
+   "critical": 0,
+   "high": 1,
+   "medium": 2,
+   "low": 0,
+   "warning": 2,
+   "info": 0,
+   "total": 5
+  },
+  "findings": [
+   {
+    "id": "H1",
+    "title": "Missing whenNotPaused Modifiers in Subscription Functions",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "M1",
+    "title": "Parameter Front-running Possible Due to Instant Changes of Rates, Fees and Rewards",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M2",
+    "title": "Unlimited subscriptionFee",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "Missing Zero Address and Zero Amount Validation Checks",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W2",
+    "title": "One-step ownership transfer",
+    "severity": "Warning",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2025/ackee-blockchain-kamino-lend-fuzz-tests-report.pdf",
+  "year": 2025,
+  "slug": "kamino-lend-fuzz-tests",
+  "client": "Kamino Lend",
+  "project": "Fuzz tests",
+  "date": "22.9.2025",
+  "counts": {
+   "critical": 0,
+   "high": 0,
+   "medium": 0,
+   "low": 0,
+   "warning": 7,
+   "info": 1,
+   "total": 8
+  },
+  "findings": [
+   {
+    "id": "W1",
+    "title": "Warning WithdrawObligationCollatera lV2 subtraction overflow",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W2",
+    "title": "Warning RepayAndWithdrawAndRede emV2 subtraction overflow",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W3",
+    "title": "Unhandled panics",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I1",
+    "title": "Unused code",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W4",
+    "title": "Borrow limit excludes fees when validating borrow amount",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W5",
+    "title": "Liquidation instruction causes panic due to unwrap on None value",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W6",
+    "title": "Withdraw obligation collateral instruction reverts due to immutable owner",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W7",
+    "title": "Instructions cause panic due to division by zero when deposited value is zero",
+    "severity": "Warning",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2025/ackee-blockchain-leech-protocol-leech-protocol-report.pdf",
+  "year": 2025,
+  "slug": "leech-protocol-leech-protocol",
+  "client": "Leech protocol",
+  "project": "Leech protocol",
+  "date": "17.2.2025",
+  "counts": {
+   "critical": 1,
+   "high": 1,
+   "medium": 3,
+   "low": 5,
+   "warning": 7,
+   "info": 15,
+   "total": 32
+  },
+  "findings": [
+   {
+    "id": "C1",
+    "title": "Lack of Atomicity in Cross-Chain Transactions",
+    "severity": "Critical",
+    "status": "Fixed"
+   },
+   {
+    "id": "H1",
+    "title": "Donation attack",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "M1",
+    "title": "data.swapperAddress is not checked in withdraw function",
+    "severity": "Medium",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "M2",
+    "title": "Initialization Function Vulnerable to Front-Running",
+    "severity": "Medium",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "M3",
+    "title": "strategy.poolShare attribute is not checked properly",
+    "severity": "Medium",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "L1",
+    "title": "No error if there is no bridge configured",
+    "severity": "Low",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "L2",
+    "title": "Pool Configuration Data Can Be Overwritten",
+    "severity": "Low",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "L3",
+    "title": "Oracle Price Feed Data Validation Missing",
+    "severity": "Low",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "L4",
+    "title": "External interaction with Chainlink is not appropriately handled",
+    "severity": "Low",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "L5",
+    "title": "Two step ownership is not used",
+    "severity": "Low",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W1",
+    "title": "Usage of transfer instead of call",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W2",
+    "title": "Direct Token Balance Checks Using balanceOf(address(this)) Present Security Risks",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W3",
+    "title": "Getter of pools does not return all members of a complex struct",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W4",
+    "title": "Unnecessary token swaps in withdrawal process",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W5",
+    "title": "Epoch Time Range Overlap in Reward Distribution",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W6",
+    "title": "Account abstraction users cannot receive unused funds back",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W7",
+    "title": "Missing Storage Gaps",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I1",
+    "title": "console.log Statements Present in Production Code",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I2",
+    "title": "Unused Custom Error Declarations",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I3",
+    "title": "Unused Event Declarations",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I4",
+    "title": "Autocompound function lacks access control",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I5",
+    "title": "Unused Contract Functions",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I6",
+    "title": "Unused imports",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I7",
+    "title": "Unused modifiers",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I8",
+    "title": "Unused using for",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I9",
+    "title": "Inconsistent msg.sender Role Validation in pause Functions",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I10",
+    "title": "The initializePosition function in Velodrome V3 strategies should be external",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I11",
+    "title": "Unused Function Parameters",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I12",
+    "title": "Inconsistent parameter naming in setRoutes functions across Velodrome strategies",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I13",
+    "title": "Unused Multichain Integration Code Present in Codebase",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I14",
+    "title": "Unused Interface and Library",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I15",
+    "title": "Incorrect Event Name in NatSpec Documentation",
+    "severity": "Info",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2025/ackee-blockchain-let's-get-hai-new-core-features-report.pdf",
+  "year": 2025,
+  "slug": "let's-get-hai-new-core-features",
+  "client": "Let’s get HAI",
+  "project": "New core features",
+  "date": "25.4.2025",
+  "counts": {
+   "critical": 2,
+   "high": 2,
+   "medium": 4,
+   "low": 3,
+   "warning": 4,
+   "info": 10,
+   "total": 25
+  },
+  "findings": [
+   {
+    "id": "C1",
+    "title": "User can claim all rewards, that StakingManager received from RewardPool",
+    "severity": "Critical",
+    "status": "Fixed"
+   },
+   {
+    "id": "H1",
+    "title": "Front-running RewardDistributor",
+    "severity": "High",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "H2",
+    "title": "External interface IPessimisticVeloLpOracle is",
+    "severity": "High",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "M1",
+    "title": "RewardPool._totalStaked variable updates incorrectly",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "L1",
+    "title": "Queued rewards in RewardPool can become stuck",
+    "severity": "Low",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "L2",
+    "title": "A user can received rewards after withdrawal process has been initiated",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "L3",
+    "title": "StakingToken.burnFrom function does not emit StakingTokenBurn event",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "Reward calculation state variables not updated in critical functions",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W2",
+    "title": "Potential underflow in math operations leads to unspecified errors",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W3",
+    "title": "Oracle vault relayers lack non-zero price validation",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W4",
+    "title": "Unchecked return value of ERC20.transfer in RewardDistributor",
+    "severity": "Warning",
+    "status": "Partially fixed"
+   },
+   {
+    "id": "I1",
+    "title": "Missing event emission for reward pool token staking",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I2",
+    "title": "RewardDistributor._claim leaf is double hashed",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I3",
+    "title": "Magic numbers",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I4",
+    "title": "Typos and missing documentation",
+    "severity": "Info",
+    "status": "Partially fixed"
+   },
+   {
+    "id": "I5",
+    "title": "Code style inconsistencies",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I6",
+    "title": "Optimization of function _getPriceValue",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I7",
+    "title": "Unused errors",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I8",
+    "title": "Unused using-for directives",
+    "severity": "Info",
+    "status": "Partially fixed"
+   },
+   {
+    "id": "I9",
+    "title": "Unused functions",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I10",
+    "title": "Variables should be immutable",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "M2",
+    "title": "stakeToken can be transferred to any other address while it is still assumed staked",
+    "severity": "Medium",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "C2",
+    "title": "User can inflate number of rewards by staking additional amount of rewards right before claiming them",
+    "severity": "Critical",
+    "status": "Fixed"
+   },
+   {
+    "id": "M3",
+    "title": "Miscalculation of rewardToken distribution",
+    "severity": "Medium",
+    "status": "Reported"
+   },
+   {
+    "id": "M4",
+    "title": "Incorrect reward calculation when reward token is the same as staking token",
+    "severity": "Medium",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2025/ackee-blockchain-lido-csm-v2-report.pdf",
+  "year": 2025,
+  "slug": "lido-csm-v2",
+  "client": "Lido",
+  "project": "CSM v2",
+  "date": "22.9.2025",
+  "counts": {
+   "critical": 0,
+   "high": 2,
+   "medium": 1,
+   "low": 3,
+   "warning": 10,
+   "info": 4,
+   "total": 20
+  },
+  "findings": [
+   {
+    "id": "H1",
+    "title": "Deposits denial of service",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "H2",
+    "title": "Incorrect enqueued keys accounting",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "M1",
+    "title": "processExitDelayReport griefing",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "L1",
+    "title": "Bond burning denial of service",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "L2",
+    "title": "Depositable count not updated in migrateToPriorityQueue",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "L3",
+    "title": "Incorrect number of migrated keys",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "Duplicate getSigningKeys call in processBadPerformanceProof",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W2",
+    "title": "Depositable validators count can be updated on non-existing node operators",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W3",
+    "title": "ValidatorWithdrawalInfo struct contains unused isSlashed field",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W4",
+    "title": "Warning _validateKeyNumberValueInte",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W5",
+    "title": "Node operators can self-refer",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W6",
+    "title": "Invalid tagging of memory-safe assembly",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W7",
+    "title": "Node operator creation transient flag not cleared",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W8",
+    "title": "Division by zero in processBadPerformanceProof",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W9",
+    "title": "submitWithdrawals griefing",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W10",
+    "title": "Unconditional emission of ReferralRecorded event",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "I1",
+    "title": "Lido and StETH ambiguous naming",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I2",
+    "title": "Typos",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I3",
+    "title": "Inconsistent unchecked use in CSBondCurve",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I4",
+    "title": "Unused code",
+    "severity": "Info",
+    "status": "Partially fixed"
+   }
+  ]
+ },
+ {
+  "file": "2025/ackee-blockchain-lido-stonks-2.0-report.pdf",
+  "year": 2025,
+  "slug": "lido-stonks-2.0",
+  "client": "Lido",
+  "project": "Stonks 2.0",
+  "date": "12.12.2025",
+  "counts": {
+   "critical": 0,
+   "high": 0,
+   "medium": 1,
+   "low": 2,
+   "warning": 5,
+   "info": 9,
+   "total": 17
+  },
+  "findings": [
+   {
+    "id": "M1",
+    "title": "Flawed ETH/USD routing",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "L1",
+    "title": "Order rounding errors",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "L2",
+    "title": "Stonks can be unpaused after",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "W1",
+    "title": "AmountConverter in the Stonks contract may not allow TOKEN_FROM and TOKEN_TO",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W2",
+    "title": "Token decimals used as",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W3",
+    "title": "Missing ETH/USD feed",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W4",
+    "title": "PRICE_UNIT and PRICE_SCALE",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W5",
+    "title": "Misleading use of errors",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "I1",
+    "title": "Inconsistency in allowing",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I2",
+    "title": "The KillEngaged should not be emitted if the the Stonks contract was already killed",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I3",
+    "title": "assertQuotable inefficiency",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I4",
+    "title": "Missing public getters",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I5",
+    "title": "Redundant MAX_DECIMALS checks",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I6",
+    "title": "Missing event emissions",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I7",
+    "title": "Inefficient variable packing",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I8",
+    "title": "Missing TokenNotConfigured",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I9",
+    "title": "Misleading event parameter",
+    "severity": "Info",
+    "status": null
+   }
+  ]
+ },
+ {
+  "file": "2025/ackee-blockchain-lido-triggerable-withdrawals-report.pdf",
+  "year": 2025,
+  "slug": "lido-triggerable-withdrawals",
+  "client": "Lido",
+  "project": "Triggerable Withdrawals",
+  "date": "16.9.2025",
+  "counts": {
+   "critical": 0,
+   "high": 0,
+   "medium": 0,
+   "low": 2,
+   "warning": 4,
+   "info": 5,
+   "total": 11
+  },
+  "findings": [
+   {
+    "id": "L1",
+    "title": "Inconsistent update of exit limits on config change",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "L2",
+    "title": "Inconsistent calculation of total requests processed",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "Unimplemented function called",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W2",
+    "title": "Missing interface inheritance",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W3",
+    "title": "Outdated IConsensusContract interface",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W4",
+    "title": "Warning _setExitDeadlineThreshold",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "I1",
+    "title": "Code optimizations",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I2",
+    "title": "Lack of event emission",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I3",
+    "title": "Lack of context in deprecated function NatSpec",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I4",
+    "title": "Unused errors",
+    "severity": "Info",
+    "status": "Partially fixed"
+   },
+   {
+    "id": "I5",
+    "title": "Unused using-for directive",
+    "severity": "Info",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2025/ackee-blockchain-liquid-bitcoin-lombard-finance-report.pdf",
+  "year": 2025,
+  "slug": "liquid-bitcoin-lombard-finance",
+  "client": "Liquid Bitcoin",
+  "project": "Lombard Finance",
+  "date": "4.4.2025",
+  "counts": {
+   "critical": 0,
+   "high": 1,
+   "medium": 6,
+   "low": 1,
+   "warning": 11,
+   "info": 3,
+   "total": 22
+  },
+  "findings": [
+   {
+    "id": "H1",
+    "title": "Possible unauthorized LBTC minting",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "M1",
+    "title": "Possible inadequate fees",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M2",
+    "title": "Possible initialization front-running",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M3",
+    "title": "Redeem does not allow for assets refund",
+    "severity": "Medium",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "M4",
+    "title": "Minters are security hazard",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "L1",
+    "title": "Uniqueness of Role- based Access Control is not guaranteed",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "Inability to transfer Config authority",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W2",
+    "title": "Treasury might cause protocol not operational",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W3",
+    "title": "Weighted validator signatures",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W4",
+    "title": "Deprecated Cross Program Invocation call",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W5",
+    "title": "Fields might be uninitialized",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W6",
+    "title": "UnstakeRequest does not take fee into consideration",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W7",
+    "title": "Potential panicking due to arithmetic overflow",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W8",
+    "title": "Unexpected behavior in vector boundaries",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W9",
+    "title": "Unfinished code may trigger undesired behavior",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "I1",
+    "title": "Inaccurate comment",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I2",
+    "title": "Code quality can be improved",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "M5",
+    "title": "Inability to execute Cross Program Invocation due to Config account being Rent payer",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M6",
+    "title": "Inability to execute Cross Program Invocation due to immutable account",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "W10",
+    "title": "Bascule Initialization front-running",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W11",
+    "title": "Inability to transfer BasculeData authority",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "I3",
+    "title": "Unnecessary storage of the Bascule program in the Config account",
+    "severity": "Info",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2025/ackee-blockchain-printr-protocol-report.pdf",
+  "year": 2025,
+  "slug": "printr-protocol",
+  "client": "Printr",
+  "project": "Protocol",
+  "date": "8.12.2025",
+  "counts": {
+   "critical": 10,
+   "high": 4,
+   "medium": 5,
+   "low": 10,
+   "warning": 15,
+   "info": 16,
+   "total": 60
+  },
+  "findings": [
+   {
+    "id": "C1",
+    "title": "Native Token is not refunded",
+    "severity": "Critical",
+    "status": null
+   },
+   {
+    "id": "C2",
+    "title": "Incorrect fee calculation for",
+    "severity": "Critical",
+    "status": null
+   },
+   {
+    "id": "C3",
+    "title": "teleport function always fails for the ITS transactions as all fees are transferred to the Printr",
+    "severity": "Critical",
+    "status": null
+   },
+   {
+    "id": "C4",
+    "title": "Inverted condition for creation",
+    "severity": "Critical",
+    "status": null
+   },
+   {
+    "id": "C5",
+    "title": "Only sending to Solana peer address even for EVMs at",
+    "severity": "Critical",
+    "status": null
+   },
+   {
+    "id": "C6",
+    "title": "Missing access control in",
+    "severity": "Critical",
+    "status": null
+   },
+   {
+    "id": "C7",
+    "title": "Recipient address is left- padded during encoding and",
+    "severity": "Critical",
+    "status": null
+   },
+   {
+    "id": "H1",
+    "title": "Loss of precision during",
+    "severity": "High",
+    "status": null
+   },
+   {
+    "id": "H2",
+    "title": "SELF immutable address pointing to implementation contract",
+    "severity": "High",
+    "status": null
+   },
+   {
+    "id": "H3",
+    "title": "Lack of destination address",
+    "severity": "High",
+    "status": null
+   },
+   {
+    "id": "M1",
+    "title": "Unchecked call in _refund",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M2",
+    "title": "Variable priceLimit is ignored",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M3",
+    "title": "teleportFrom function does not work due to insufficient",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M4",
+    "title": "Potential overflow on teleport",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "L1",
+    "title": "Everyone can link telecoins to",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L2",
+    "title": "Missing refund in teleport",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L3",
+    "title": "Limited gas for ETH transfers causes withdrawal failures for smart contract wallets",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L4",
+    "title": "Possible overflow in print",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L5",
+    "title": "Ambiguous error",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "W1",
+    "title": "Incorrect value of issuedSupply",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W2",
+    "title": "Ignoring failure of calling decimals function of the base pair token",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W3",
+    "title": "Approval for the ITS token manager is needed before teleporting",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W4",
+    "title": "Documentation disrepency",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W5",
+    "title": "No verification on which chain",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W6",
+    "title": "Code size is too large",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W7",
+    "title": "Whitelisted addresses cannot",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W8",
+    "title": "Amount calculation uses maxPrice for calculation, resulting",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "I1",
+    "title": "No validation for zero",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I2",
+    "title": "No explanation for using",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I3",
+    "title": "Misleading information in",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I4",
+    "title": "Incorrect NatSpec title in",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I5",
+    "title": "Inconsistent contract names",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I6",
+    "title": "Unused errors",
+    "severity": "Info",
+    "status": "Partially fixed"
+   },
+   {
+    "id": "I7",
+    "title": "Unused interfaces and libraries",
+    "severity": "Info",
+    "status": "Partially fixed"
+   },
+   {
+    "id": "I8",
+    "title": "Unused events",
+    "severity": "Info",
+    "status": "Partially fixed"
+   },
+   {
+    "id": "I9",
+    "title": "Unused functions",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I10",
+    "title": "Unused imports",
+    "severity": "Info",
+    "status": "Partially fixed"
+   },
+   {
+    "id": "C8",
+    "title": "DOS when handling initial price fix due to incorrect liquidity parameter",
+    "severity": "Critical",
+    "status": null
+   },
+   {
+    "id": "C9",
+    "title": "CREATE2 deployment of LZChannel results in different",
+    "severity": "Critical",
+    "status": null
+   },
+   {
+    "id": "H4",
+    "title": "Overestimated base token amount required for ERC20 trades after graduation",
+    "severity": "High",
+    "status": null
+   },
+   {
+    "id": "L6",
+    "title": "Treasury accepts any NFT token instead of only LP position NFTs",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "W9",
+    "title": "Merchantmoe Liquidity Module is not implemented correctly",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W10",
+    "title": "Value overflow may limit",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W11",
+    "title": "Confusing parameter semantics in _buy function due to overloaded params.amount usage",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W12",
+    "title": "HyperSwap behavior may differ from UniswapV3 due to modified source code",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "I11",
+    "title": "Missing permit invalidation",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I12",
+    "title": "Missing events for critical operations that distinguish behavior",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "C10",
+    "title": "Removed approve consumption allows approve vulnerability",
+    "severity": "Critical",
+    "status": null
+   },
+   {
+    "id": "M5",
+    "title": "All Printed tokens are sent to the liquidity pool even if they are",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "L7",
+    "title": "Usage of transfer in Telecoin",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "L8",
+    "title": "priceAfter is used as",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L9",
+    "title": "Inconsistent refund for ERC20",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L10",
+    "title": "permitWitnessCall forwards msg.value instead of signed call.nativeValue",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "W13",
+    "title": "Attacker can create tokens with the same symbol on different chains to drain legitimate liquidity",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W14",
+    "title": "Tokens are refunded and not",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W15",
+    "title": "Attacker can front-run the liquidity pool creation and make graduation fail",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "I13",
+    "title": "Withdraw forwards all gas",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I14",
+    "title": "IntentProxy constructor has payable parameter despite non- payable function",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I15",
+    "title": "_isTeleporting is not correctly",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I16",
+    "title": "Token URI is not in base64 format as mentioned in the documentation",
+    "severity": "Info",
+    "status": null
+   }
+  ]
+ },
+ {
+  "file": "2025/ackee-blockchain-safe-smart-account-report.pdf",
+  "year": 2025,
+  "slug": "safe-smart-account",
+  "client": "Safe",
+  "project": "Smart Account",
+  "date": "28.5.2025",
+  "counts": {
+   "critical": 0,
+   "high": 0,
+   "medium": 1,
+   "low": 2,
+   "warning": 7,
+   "info": 9,
+   "total": 19
+  },
+  "findings": [
+   {
+    "id": "M1",
+    "title": "Front-running attack can bypass callback execution during Safe deployment",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "L1",
+    "title": "Low CompatibilityFallbackHandle",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "L2",
+    "title": "Strict calldata check on masterCopy call",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "Misleading event emissions",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W2",
+    "title": "Use of precomputed msg.data",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W3",
+    "title": "Scratch space assumed zeroed out",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W4",
+    "title": "Safe setup may emit outdated information",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W5",
+    "title": "onlyNonceZero check can be bypassed",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W6",
+    "title": "Locked tokens possibility",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W7",
+    "title": "ProxyCreationL2 nonce value is not user given argument",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "I1",
+    "title": "Documentation issues",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I2",
+    "title": "Unnecessary typecasts to payable",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I3",
+    "title": "Code optimizations",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I4",
+    "title": "Factory initializer error not propagated",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I5",
+    "title": "No view function for FallbackManager handler",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I6",
+    "title": "SafeStorage can be deﬁned as abstract",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I7",
+    "title": "Missing L2-specific variant of createChainSpecificProxyWit hNonce",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I8",
+    "title": "Interface type used for parameter that accepts zero address",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I9",
+    "title": "ChangedThreshold event is emitted unconditionally",
+    "severity": "Info",
+    "status": "Acknowledged"
+   }
+  ]
+ },
+ {
+  "file": "2025/ackee-blockchain-unstoppable-domains-web3-domains-report.pdf",
+  "year": 2025,
+  "slug": "unstoppable-domains-web3-domains",
+  "client": "Unstoppable Domains",
+  "project": "Web3 Domains",
+  "date": "24.4.2025",
+  "counts": {
+   "critical": 0,
+   "high": 0,
+   "medium": 0,
+   "low": 1,
+   "warning": 5,
+   "info": 3,
+   "total": 9
+  },
+  "findings": [
+   {
+    "id": "L1",
+    "title": "Insufficient mutability for refund recipient",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "Second-level domain can be blocked forever",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W2",
+    "title": "Possibility for losing the ProgramAuthority access",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W3",
+    "title": "Expiration does not sufficiently limit the Second-level domain updates",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W4",
+    "title": "Record values are not fully overwritten",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W5",
+    "title": "Insufficient Top-Level Domain Validation",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I1",
+    "title": "Unnecessary space allocation for the Tld account",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I2",
+    "title": "Unnecessary source code",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I3",
+    "title": "InitSpace macro can be used instead of literal values",
+    "severity": "Info",
+    "status": "Acknowledged"
+   }
+  ]
+ },
+ {
+  "file": "2025/ackee-blockchain-vfat-farm-strategies-report.pdf",
+  "year": 2025,
+  "slug": "vfat-farm-strategies",
+  "client": "Vfat",
+  "project": "Farm Strategies",
+  "date": "19.6.2025",
+  "counts": {
+   "critical": 0,
+   "high": 0,
+   "medium": 1,
+   "low": 1,
+   "warning": 6,
+   "info": 4,
+   "total": 12
+  },
+  "findings": [
+   {
+    "id": "M1",
+    "title": "Front-run of Sickle deployment gives an opportunity for attacker to specify arbitrary approved and referralCode arguments",
+    "severity": "Medium",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "L1",
+    "title": "The charge fee can be bypassed for several functions",
+    "severity": "Low",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W1",
+    "title": "Withdrawal of funds can be blocked by Collector contract by not accepting tokens",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W2",
+    "title": "Connectors are single point of failure",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W3",
+    "title": "Usage of function with inplace=True argument",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W4",
+    "title": "Missing CompoundFor fee calculation",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W5",
+    "title": "block.timestamp is used for swap deadline",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W6",
+    "title": "Incorrect price calculation",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I1",
+    "title": "Missing NatSpec comments",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I2",
+    "title": "Potential incorrect fee calculation",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I3",
+    "title": "Unexpected revert in increase function",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I4",
+    "title": "Missing events in MultiFarmStrategy",
+    "severity": "Info",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2025/ackee-blockchain-vfat-sickle-report.pdf",
+  "year": 2025,
+  "slug": "vfat-sickle",
+  "client": "Vfat",
+  "project": "Sickle",
+  "date": "9.5.2025",
+  "counts": {
+   "critical": 0,
+   "high": 1,
+   "medium": 1,
+   "low": 1,
+   "warning": 16,
+   "info": 12,
+   "total": 31
+  },
+  "findings": [
+   {
+    "id": "H1",
+    "title": "Whitelisted callers can perform delegatecall on every Sickle",
+    "severity": "High",
+    "status": "Reported"
+   },
+   {
+    "id": "M1",
+    "title": "Referral code setter can be front-run",
+    "severity": "Medium",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "L1",
+    "title": "Non-contract registries can cause reverts",
+    "severity": "Low",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "Incomplete data validation for NFT positions",
+    "severity": "Warning",
+    "status": "Partially fixed"
+   },
+   {
+    "id": "W2",
+    "title": "Duplicate Sickle retrieval",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W3",
+    "title": "Potential underflow or overflow in tick range calculation",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W4",
+    "title": "Variable shadowing",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W5",
+    "title": "Insufficient data validation in the PositionSettingsRegistry",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W6",
+    "title": "Incorrect price calculation in PositionSettingsRegistry",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W7",
+    "title": "Incorrect usage of Initializable",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W8",
+    "title": "Variable naming convention",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W9",
+    "title": "One-step ownership transfer",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W10",
+    "title": "Duplicate tokens in feeTokens array can lead to",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W11",
+    "title": "Inconsistent handling of ETH and WETH across the FeesLib contract",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W12",
+    "title": "Ambiguous handling of the native value in the SwapLib contract",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W13",
+    "title": "Misleading inheritance",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W14",
+    "title": "No input array length validation",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W15",
+    "title": "No data validation on registry adding and updates",
+    "severity": "Warning",
+    "status": "Partially fixed"
+   },
+   {
+    "id": "W16",
+    "title": "Missing zero address validation",
+    "severity": "Warning",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "I1",
+    "title": "Duplicate code",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I2",
+    "title": "Usage of magic constants",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I3",
+    "title": "Unconsolidated storage variable definitions",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I4",
+    "title": "Redundant storage variable",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I5",
+    "title": "Mapping isCustomRegistry is redundant",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I6",
+    "title": "Inconsistent function naming convention",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I7",
+    "title": "Typographical error in function comment",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I8",
+    "title": "Misleading error name",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I9",
+    "title": "Unused errors",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I10",
+    "title": "Redundant function",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I11",
+    "title": "Missing duplicate registry validation",
+    "severity": "Info",
+    "status": "Partially fixed"
+   },
+   {
+    "id": "I12",
+    "title": "Errors in documentation",
+    "severity": "Info",
+    "status": "Fixed"
+   }
+  ]
+ },
+ {
+  "file": "2025/ackee-blockchain-watt-protocol-first-universal-liquid-report.pdf",
+  "year": 2025,
+  "slug": "watt-protocol-first-universal-liquid",
+  "client": "Watt Protocol",
+  "project": "First universal liquid staking for Solana",
+  "date": "30.6.2025",
+  "counts": {
+   "critical": 7,
+   "high": 4,
+   "medium": 3,
+   "low": 0,
+   "warning": 5,
+   "info": 2,
+   "total": 21
+  },
+  "findings": [
+   {
+    "id": "C1",
+    "title": "Mismatched LP token and pool state validation leads to inflated rewards",
+    "severity": "Critical",
+    "status": "Fixed"
+   },
+   {
+    "id": "C2",
+    "title": "Incorrect return statement can cause incorrect liquidity accumulation",
+    "severity": "Critical",
+    "status": "Fixed"
+   },
+   {
+    "id": "C3",
+    "title": "Possibility to accumulate additional fees from users through Amplifier Config repeated initialization",
+    "severity": "Critical",
+    "status": "Fixed"
+   },
+   {
+    "id": "C4",
+    "title": "Unstake function allows full withdrawal while maintaining staking position",
+    "severity": "Critical",
+    "status": "Fixed"
+   },
+   {
+    "id": "C5",
+    "title": "Repeated unstake-stake cycle enables unlimited liquidity multiplication",
+    "severity": "Critical",
+    "status": "Fixed"
+   },
+   {
+    "id": "C6",
+    "title": "Missing FeeConfig validation allows zero-fee mint creation",
+    "severity": "Critical",
+    "status": "Fixed"
+   },
+   {
+    "id": "C7",
+    "title": "Possibility to use fradulent Raydium pool to stake worthless LP Tokens and receive staking rewards for legitimate token",
+    "severity": "Critical",
+    "status": "Fixed"
+   },
+   {
+    "id": "H1",
+    "title": "Division by zero in unstake due to uninitialized global accumulator",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "H2",
+    "title": "Protocol state reset discards accumulated fees",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "H3",
+    "title": "Preemptive lamport transfer blocks mint initialization",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "H4",
+    "title": "Unrestricted fee configuration allows excessive fees",
+    "severity": "High",
+    "status": "Fixed"
+   },
+   {
+    "id": "M1",
+    "title": "Unvalidated Token-2022 extensions enable vault draining",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M2",
+    "title": "Unvalidated freeze authority enables permanent fund lockup",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "M3",
+    "title": "Unvalidated fee configuration can prevent token unwrapping",
+    "severity": "Medium",
+    "status": "Fixed"
+   },
+   {
+    "id": "W1",
+    "title": "Zero distribution rate initialization blocks fee claims",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "W2",
+    "title": "Inconsistent naming between epoch field and slot data",
+    "severity": "Warning",
+    "status": "Partially fixed"
+   },
+   {
+    "id": "W3",
+    "title": "Single field updates require complete configuration reentry",
+    "severity": "Warning",
+    "status": "Partially fixed"
+   },
+   {
+    "id": "W4",
+    "title": "Mint authority validation placed in wrong instruction",
+    "severity": "Warning",
+    "status": "Fixed"
+   },
+   {
+    "id": "I1",
+    "title": "Unnecessary / Unusual source code",
+    "severity": "Info",
+    "status": "Partially fixed"
+   },
+   {
+    "id": "I2",
+    "title": "Use Raydium SDK instead of own implementation if possible",
+    "severity": "Info",
+    "status": "Acknowledged"
+   },
+   {
+    "id": "W5",
+    "title": "FeeConfig account not updated when transfer fees are updated",
+    "severity": "Warning",
+    "status": "Reported"
+   }
+  ]
+ },
+ {
+  "file": "2026/ackee-blockchain-lido-vault-wrapper-report.pdf",
+  "year": 2026,
+  "slug": "lido-vault-wrapper",
+  "client": "Lido",
+  "project": "Vault Wrapper",
+  "date": null,
+  "counts": {
+   "critical": 0,
+   "high": 0,
+   "medium": 0,
+   "low": 2,
+   "warning": 3,
+   "info": 9,
+   "total": 14
+  },
+  "findings": [
+   {
+    "id": "L1",
+    "title": "SocializedLoss event emits",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L2",
+    "title": "Rebalance preview",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "W1",
+    "title": "Shares cannot be burnt when exceeding liability exists on pool and liability on vault is low",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W2",
+    "title": "Possible type mismatch during calling",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W3",
+    "title": "Unsafe transfer in",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "I1",
+    "title": "Misleading error name in",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I2",
+    "title": "Potentially misleading",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I3",
+    "title": "Incomplete documentation",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I4",
+    "title": "Unused interfaces and",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I5",
+    "title": "Unused errors",
+    "severity": "Info",
+    "status": "Fixed"
+   },
+   {
+    "id": "I6",
+    "title": "Public functions can be",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I7",
+    "title": "Role constants read from Dashboard implementation instead of proxy",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I8",
+    "title": "createPoolFinish forwards full msg.value instead of exact",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I9",
+    "title": "calculateCurrentStethShareRate",
+    "severity": "Info",
+    "status": null
+   }
+  ]
+ },
+ {
+  "file": "2026/ackee-blockchain-metadao-the-fundraising-and-report.pdf",
+  "year": 2026,
+  "slug": "metadao-the-fundraising-and",
+  "client": "MetaDAO",
+  "project": "The fundraising and governance platform",
+  "date": null,
+  "counts": {
+   "critical": 1,
+   "high": 2,
+   "medium": 2,
+   "low": 2,
+   "warning": 7,
+   "info": 6,
+   "total": 20
+  },
+  "findings": [
+   {
+    "id": "C1",
+    "title": "u128→u64 downcast during withdraw_liquidity corrupts share",
+    "severity": "Critical",
+    "status": null
+   },
+   {
+    "id": "H1",
+    "title": "LP Position Seeds/Authority",
+    "severity": "High",
+    "status": null
+   },
+   {
+    "id": "H2",
+    "title": "Oracle configuration can be changed during an unlock period, enabling TWAP manipulation",
+    "severity": "High",
+    "status": null
+   },
+   {
+    "id": "M1",
+    "title": "Stale change requests can be executed after recipient or authority changes",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M2",
+    "title": "Oracle configuration changes allow using an untrusted",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "L1",
+    "title": "Rent from closed bid wall accounts can be claimed by unauthorized users",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L2",
+    "title": "TWAP accumulator uses new_observation for the prior interval, enabling retroactive per- minute weighting under 60s update gating",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "W1",
+    "title": "Compile-time gated admin check allows unauthorized fee",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W2",
+    "title": "Multiple instructions allow zero-amount operations causing",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W3",
+    "title": "Missing resolved check in split_tokens and merge_tokens",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W4",
+    "title": "DAO pass thresholds are not snapshotted per-proposal, allowing governance to change proposal finalization criteria mid- flight",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W5",
+    "title": "Hardcoded fee recipient address prevents rotating the Bid",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W6",
+    "title": "Single-step authority",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "I1",
+    "title": "O(N^2) linear search in redeem_tokens causes unnecessary compute usage",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I2",
+    "title": "Missing validation in initialize_dao allows identical base",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I3",
+    "title": "Incorrect error message in initialize_proposal contradicts Active status validation",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I4",
+    "title": "Performance packages cannot be closed after all",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I5",
+    "title": "Recipient and authority can",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I6",
+    "title": "Anyone can complete unlock, allowing third parties to choose the TWAP evaluation time",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "W7",
+    "title": "Proposal finalization depends on a post-deadline TWAP update",
+    "severity": "Warning",
+    "status": null
+   }
+  ]
+ },
+ {
+  "file": "2026/ackee-blockchain-zodial-zodial-report.pdf",
+  "year": 2026,
+  "slug": "zodial-zodial",
+  "client": "Zodial",
+  "project": "Zodial",
+  "date": null,
+  "counts": {
+   "critical": 0,
+   "high": 3,
+   "medium": 15,
+   "low": 29,
+   "warning": 4,
+   "info": 5,
+   "total": 56
+  },
+  "findings": [
+   {
+    "id": "H1",
+    "title": "Off-chain rate-limiter trust model: overshoot within the trust window, skippable slot ranges, and unrecoverable gap on long downtime",
+    "severity": "High",
+    "status": null
+   },
+   {
+    "id": "H2",
+    "title": "LP witness cache and staging paths are permissionless, enabling cache lock, eviction griefing, and attacker-shaped entries",
+    "severity": "High",
+    "status": null
+   },
+   {
+    "id": "H3",
+    "title": "Receivership liquidation bypass via dangling LiquidationRecord linkage",
+    "severity": "High",
+    "status": null
+   },
+   {
+    "id": "M1",
+    "title": "migrate_curve is permissionless, skips accrue, and skips post-construction validation",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M2",
+    "title": "ignore_healthy closeout path skips the premium cap",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M3",
+    "title": "init_global_fee_state is unauthenticated, allowing any caller to win the deploy/init race and become permanent global_fee_admin",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M4",
+    "title": "Staked-with-Pyth-push oracle reads raw SVSP fields",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M5",
+    "title": "lending_pool_accrue_bank_interest is not gated by the protocol pause",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M6",
+    "title": "Pairwise liq_bonus_bps = 10000 lets",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M7",
+    "title": "transfer_to_new_account",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M8",
+    "title": "Bank creation does not screen Token-2022 mint extensions or transfer controls",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M9",
+    "title": "Permissionless propagation can override manual staked bank configuration",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M10",
+    "title": "keeper_close_order / close_order rent refund goes to a caller-chosen recipient",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M11",
+    "title": "Token-2022 transfer-fee mints: outbound vault transfers underpay destinations and inbound integration deposits overcredit depositors",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M12",
+    "title": "Operation-type enforcement checks use tolerance without clamping",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M13",
+    "title": "Order execution snapshots",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M14",
+    "title": "Stale orders can execute against unrelated positions because tags are reusable",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "M15",
+    "title": "Rate-limiter u64 → i64 narrowing is exploitable at",
+    "severity": "Medium",
+    "status": null
+   },
+   {
+    "id": "L1",
+    "title": "Global panic_pause does not take effect until per-group propagation",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L2",
+    "title": "validate_instructions allowlist of external-program ixes",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L3",
+    "title": "lending_account_close_balance does not check session flags",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L4",
+    "title": "No bounds validation on",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L5",
+    "title": "lending_pool_update_fees_destinat",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L6",
+    "title": "Admin and delegate",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L7",
+    "title": "lending_pool_withdraw_insurance accepts unbounded withdrawals",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L8",
+    "title": "lending_account_clear_emissions is permissionless",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L9",
+    "title": "Configuring rate limits resets limiter windows, allowing history erasure via no-op updates",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L10",
+    "title": "marginfi_account_update_emissions",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L11",
+    "title": "Bankruptcy-fallback liquidation path checks only liability strict-decrease",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L12",
+    "title": "juplend_init_position activates the bank without",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L13",
+    "title": "JupLend claim_account is unchecked and trusted to remain unused by the CPI",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L14",
+    "title": "Tokenless-deleveraging banks still contribute full Initial- margin collateral",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L15",
+    "title": "pairwise_row_version uses unix_timestamp and cannot",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L16",
+    "title": "LP witness staging entries are not bound to the oracle slot they were solved against",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L17",
+    "title": "set_fixed_oracle_price accepts arbitrarily large prices and bypasses oracle staleness",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L18",
+    "title": "close_bank does not verify outstanding-fee counters and can strand collected fees",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L19",
+    "title": "Pairwise registry accepts dangerous LTV and liquidation- bonus values",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L20",
+    "title": "close_balance does not update bank total shares or position counts",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L21",
+    "title": "deposit_up_to_limit uses pre-accrual capacity, then can fail post-accrual",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L22",
+    "title": "should_skip_rate_limit does not skip order execution flows",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L23",
+    "title": "Fee state propagation has no version check between",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L24",
+    "title": "lending_pool_withdraw_fees_permis",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L25",
+    "title": "pulse_bank_price_cache is",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L26",
+    "title": "keeper_close_order can be bricked by reusing the closed marginfi_account address",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L27",
+    "title": "Emode clone skips",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L28",
+    "title": "Isolated assets can be stranded after equity-based bankruptcy disablement",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "L29",
+    "title": "Frozen account authorities can still close orders and clear keeper-close tags",
+    "severity": "Low",
+    "status": null
+   },
+   {
+    "id": "W1",
+    "title": "daily_limit = 0 disables deleverage withdrawal limit enforcement while setter rejects 0",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W2",
+    "title": "Outflow circuit breakers are controlled by the same admin domain they intend to constrain",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W3",
+    "title": "Single-step authority transfer for marginfi_group.admin",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "W4",
+    "title": "New groups ignore global",
+    "severity": "Warning",
+    "status": null
+   },
+   {
+    "id": "I1",
+    "title": "Inline LP witness has no",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I2",
+    "title": "lp_margin_improvement_epsilon =",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I3",
+    "title": "LEGACY_RISK_FALLBACK_ENABLED",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I4",
+    "title": "Pairwise registry stale-row error blocks legitimate users when admin forgets sync",
+    "severity": "Info",
+    "status": null
+   },
+   {
+    "id": "I5",
+    "title": "Pair-indices canonicalization can silently overwrite asymmetric updates",
+    "severity": "Info",
+    "status": null
+   }
+  ]
+ }
+]
