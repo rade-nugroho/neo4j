@@ -17,6 +17,7 @@ Transport (SSE by default; clients connect to http://MCP_HOST:MCP_PORT/sse):
 """
 import hmac
 import os
+import re
 
 import httpx
 from mcp.server.fastmcp import FastMCP
@@ -127,19 +128,28 @@ def describe(name: str) -> dict:
 
 @mcp.tool()
 def search(text: str, limit: int = 25) -> dict:
-    """Case-insensitive keyword search across every property of every node (list values included)."""
-    # shortcut: full scan with CONTAINS, fine for thousands of nodes; switch to a full-text index beyond that
+    """Case-insensitive keyword search across every property of every node (list values included).
+
+    A node matches when every word of `text` occurs somewhere in its properties, in any order and in any
+    property, so "uninitialized proxy" also finds "uninitialized-proxy". Exact-phrase and name/title hits rank first.
+    """
+    words = re.findall(r"\w+", text.lower())
+    if not words:
+        return {"rows": [], "note": "search text has no words"}
+    # shortcut: full scan with CONTAINS, fine for tens of thousands of nodes; switch to a full-text index beyond that
     return run(
         "MATCH (n) "
-        "WITH n, [k IN keys(n) WHERE any(v IN CASE WHEN valueType(n[k]) STARTS WITH 'LIST' THEN n[k] ELSE [n[k]] END "
-        "  WHERE toLower(toString(v)) CONTAINS toLower($text))] AS matchedKeys "
-        "WHERE size(matchedKeys) > 0 "
-        "RETURN labels(n) AS labels, n.name AS name, matchedKeys, "
-        "[k IN matchedKeys | k + ': ' + CASE WHEN valueType(n[k]) STARTS WITH 'LIST' "
+        "WITH n, [k IN keys(n) | [k, CASE WHEN valueType(n[k]) STARTS WITH 'LIST' "
         "  THEN reduce(s = '', v IN n[k] | s + CASE s WHEN '' THEN '' ELSE '; ' END + toString(v)) "
-        "  ELSE toString(n[k]) END] AS matchedText "
-        "ORDER BY name LIMIT $limit",
-        {"text": text, "limit": limit},
+        "  ELSE toString(n[k]) END]] AS props "
+        "WHERE all(w IN $words WHERE any(p IN props WHERE toLower(p[1]) CONTAINS w)) "
+        "WITH n, [p IN props WHERE any(w IN $words WHERE toLower(p[1]) CONTAINS w)] AS hits, "
+        "  toLower(coalesce(toString(n.name), '') + ' ' + coalesce(toString(n.title), '')) AS heading "
+        "RETURN labels(n) AS labels, n.name AS name, [p IN hits | p[0]] AS matchedKeys, "
+        "  [p IN hits | p[0] + ': ' + left(p[1], 300)] AS matchedText "
+        "ORDER BY any(p IN hits WHERE toLower(p[1]) CONTAINS $phrase) DESC, "
+        "  size([w IN $words WHERE heading CONTAINS w]) DESC, name LIMIT $limit",
+        {"words": words, "phrase": text.lower().strip(), "limit": limit},
     )
 
 

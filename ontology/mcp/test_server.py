@@ -76,6 +76,10 @@ async def checks(url: str) -> None:
 
         _, hits = await call("search", text="NULL")  # case-insensitive, matches the God Object indicator
         assert "The God Object" in [h["name"] for h in hits["rows"]], hits
+        _, hits = await call("search", text="object, GOD")  # every word, any order, punctuation ignored
+        assert hits["rows"][0]["name"] == "The God Object", hits
+        _, hits = await call("search", text="god zzznotthere")  # all words must match
+        assert hits["rows"] == [], hits
 
         _, none = await call("describe", name="does-not-exist")
         assert none["rows"] == [], none
