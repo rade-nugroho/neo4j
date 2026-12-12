@@ -3,9 +3,6 @@ services:
     image: neo4j:5.26-community
     environment:
       - NEO4J_AUTH=neo4j/${SERVICE_PASSWORD_NEO4J}
-    ports:
-      - "7687:7687"
-      - "7474:7474"
     volumes:
       - neo4j-data:/data
       - neo4j-logs:/logs
